@@ -1,0 +1,42 @@
+{
+    "columns": [
+        {
+            "title": { "fr": "Simuler" },
+            "links": [
+                { "label": { "fr": "Vulnérabilité énergétique" }, "url": "/simulateurs/vulnerabilite-energetique" },
+                { "label": { "fr": "Coût des travaux & matériaux" }, "url": "/simulateurs/cout-travaux-materiaux" },
+                { "label": { "fr": "Rénovation énergétique" }, "url": "/travaux" },
+                { "label": { "fr": "Construction neuve" }, "url": "/construction-neuve" }
+            ]
+        },
+        {
+            "title": { "fr": "Professionnels" },
+            "links": [
+                { "label": { "fr": "Annuaire des pros" }, "url": "/annuaire" },
+                { "label": { "fr": "Constructeurs & artisans" }, "url": "/professionnels" },
+                { "label": { "fr": "Fournisseurs" }, "url": "/fournisseurs" },
+                { "label": { "fr": "Aienova Nexus Daimyo" }, "url": "/aienova-nexus-daimyo" },
+                { "label": { "fr": "Devenir partenaire" }, "url": "/devenir-partenaire" }
+            ]
+        },
+        {
+            "title": { "fr": "Tomoie" },
+            "links": [
+                { "label": { "fr": "À propos" }, "url": "/a-propos" },
+                { "label": { "fr": "Comment ça marche" }, "url": "/comment-ca-marche" },
+                { "label": { "fr": "Blog & conseils" }, "url": "/blog" },
+                { "label": { "fr": "FAQ" }, "url": "/faq" },
+                { "label": { "fr": "Contact" }, "url": "/contact" }
+            ]
+        },
+        {
+            "title": { "fr": "Légal" },
+            "links": [
+                { "label": { "fr": "Mentions légales" }, "url": "/mentions-legales" },
+                { "label": { "fr": "Politique de confidentialité" }, "url": "/politique-de-confidentialite" },
+                { "label": { "fr": "Conditions générales d'utilisation" }, "url": "/conditions-generales" }
+            ]
+        }
+    ],
+    "copyrightSuffix": { "fr": "Tomoie — un projet de l'écosystème Aienova Nexus. Les simulations sont des aides à la décision et ne remplacent ni un audit énergétique, ni une étude thermique, ni un devis." }
+}

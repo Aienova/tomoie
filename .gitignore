@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.pnpm-store
+dev.log
+/public/src
+.env.local
+.env*.local
+
+# Personal editor settings and VS Code extension runtime files
+.vscode/
+.github/modernize/
+public/*-submissions/*.txt

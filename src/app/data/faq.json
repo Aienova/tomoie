@@ -1,0 +1,172 @@
+[
+  {
+    "position": 1,
+    "category": "particuliers",
+    "question": {
+      "fr": "Qu'est-ce que Tomoie ?"
+    },
+    "answer": {
+      "fr": "Tomoie est une plateforme qui transforme un projet de construction ou de rénovation énergétique en parcours de décision clair : simulation, analyse de la vulnérabilité énergétique du logement, estimation des coûts et des matériaux, puis mise en relation avec des professionnels et fournisseurs adaptés à votre région."
+    }
+  },
+  {
+    "position": 2,
+    "category": "simulateurs",
+    "question": {
+      "fr": "Les simulateurs sont-ils gratuits ?"
+    },
+    "answer": {
+      "fr": "Oui. Les simulateurs de vulnérabilité énergétique et de coûts des travaux et matériaux sont gratuits et sans inscription. Vos réponses restent dans votre navigateur."
+    }
+  },
+  {
+    "position": 3,
+    "category": "simulateurs",
+    "question": {
+      "fr": "Que mesure la « vulnérabilité énergétique » ?"
+    },
+    "answer": {
+      "fr": "Elle croise quatre axes : le climat et le territoire (zone climatique, altitude, chaleur estivale), le bâti et l'enveloppe (époque, isolation, menuiseries), les usages et l'énergie (consommation estimée, énergie de chauffage, âge du système) et l'exposition aux risques (humidité, surchauffe, facture élevée). Le résultat est une note de A à G et un verdict sur l'ampleur des travaux à envisager."
+    }
+  },
+  {
+    "position": 4,
+    "category": "simulateurs",
+    "question": {
+      "fr": "Le simulateur remplace-t-il un DPE ou un audit énergétique ?"
+    },
+    "answer": {
+      "fr": "Non. Il s'agit d'une estimation indicative fondée sur des données statistiques. Seul un diagnostiqueur certifié peut établir un DPE, et un audit énergétique réalisé par un professionnel qualifié est nécessaire pour bâtir un scénario de travaux définitif."
+    }
+  },
+  {
+    "position": 5,
+    "category": "simulateurs",
+    "question": {
+      "fr": "D'où viennent les prix du simulateur de coûts ?"
+    },
+    "answer": {
+      "fr": "Ce sont des fourchettes de prix moyens constatés, fourniture et pose, ajustées selon la région. Elles seront affinées avec les devis réels des professionnels partenaires. Le prix final dépend toujours de l'état du bâtiment et du devis signé."
+    }
+  },
+  {
+    "position": 6,
+    "category": "particuliers",
+    "question": {
+      "fr": "Comment savoir si mon logement a besoin d'une rénovation d'ampleur ?"
+    },
+    "answer": {
+      "fr": "Lancez le simulateur de vulnérabilité : il indique si une rénovation d'ampleur, une rénovation ciblée ou de simples optimisations semblent justifiées, et dans quel ordre traiter les points faibles. Un logement estimé F ou G ou cumulant plusieurs faiblesses relève généralement d'une rénovation d'ampleur."
+    }
+  },
+  {
+    "position": 7,
+    "category": "particuliers",
+    "question": {
+      "fr": "Quelles aides puis-je obtenir ?"
+    },
+    "answer": {
+      "fr": "Plusieurs dispositifs peuvent s'appliquer : MaPrimeRénov', certificats d'économies d'énergie (CEE), éco-prêt à taux zéro, TVA à taux réduit et aides locales. Leurs montants et conditions évoluent : ils doivent être vérifiés à la date de votre projet, par exemple auprès d'un conseiller France Rénov'."
+    }
+  },
+  {
+    "position": 8,
+    "category": "particuliers",
+    "question": {
+      "fr": "Les entreprises de l'annuaire sont-elles vérifiées ?"
+    },
+    "answer": {
+      "fr": "Pendant la phase de lancement, l'annuaire présente des fiches de démonstration fictives. À terme, chaque entreprise fera l'objet de contrôles administratifs et d'assurances, de la vérification des qualifications déclarées (RGE notamment), de références et de zones d'intervention. Le référencement ne vaut pas garantie absolue : les critères seront publics."
+    }
+  },
+  {
+    "position": 9,
+    "category": "particuliers",
+    "question": {
+      "fr": "Tomoie réalise-t-il les travaux ?"
+    },
+    "answer": {
+      "fr": "Non. Tomoie vous aide à préparer et comparer votre projet, puis vous met en relation avec des professionnels indépendants. Le contrat de travaux est signé directement entre vous et l'entreprise choisie."
+    }
+  },
+  {
+    "position": 10,
+    "category": "professionnels",
+    "question": {
+      "fr": "Je suis artisan ou constructeur : que m'apporte Tomoie ?"
+    },
+    "answer": {
+      "fr": "Des demandes de projets qualifiées et documentées (simulation, caractéristiques du bien, niveau d'avancement), des outils pour chiffrer et suivre vos chantiers, et l'accès aux fournisseurs régionaux. Les structures plus importantes peuvent passer sur Aienova Nexus Daimyo, l'environnement premium multi-utilisateurs."
+    }
+  },
+  {
+    "position": 11,
+    "category": "professionnels",
+    "question": {
+      "fr": "Comment rejoindre le réseau de professionnels ?"
+    },
+    "answer": {
+      "fr": "Remplissez le formulaire « Devenir partenaire » : nous échangerons en visioconférence pour comprendre votre activité, vos zones d'intervention et vos spécialités avant votre référencement."
+    }
+  },
+  {
+    "position": 12,
+    "category": "professionnels",
+    "question": {
+      "fr": "Qu'est-ce qu'Aienova Nexus Daimyo ?"
+    },
+    "answer": {
+      "fr": "C'est la version premium de l'écosystème Aienova Nexus, pensée pour les structures de plus grande taille : gestion multi-utilisateurs, portefeuille de projets et coordination élargie. Tomoie porte l'expérience métier de l'habitat, Daimyo apporte l'environnement de gestion professionnel."
+    }
+  },
+  {
+    "position": 13,
+    "category": "professionnels",
+    "question": {
+      "fr": "Combien coûte l'espace professionnel ?"
+    },
+    "answer": {
+      "fr": "Un niveau Découverte gratuit permet de tester la plateforme. Les abonnements professionnels sont proposés selon la taille et les usages de l'entreprise ; les tarifs de lancement sont indicatifs et en cours de validation."
+    }
+  },
+  {
+    "position": 14,
+    "category": "fournisseurs",
+    "question": {
+      "fr": "Je suis fournisseur de matériaux : comment être visible ?"
+    },
+    "answer": {
+      "fr": "Référencez votre entreprise, structurez votre catalogue (fiches techniques, performances, certifications) et associez vos produits aux régions desservies. Tomoie recommande ensuite les matériaux adaptés au climat, au bâti et au scénario de travaux de chaque projet."
+    }
+  },
+  {
+    "position": 15,
+    "category": "fournisseurs",
+    "question": {
+      "fr": "Les produits recommandés sont-ils sponsorisés ?"
+    },
+    "answer": {
+      "fr": "Les recommandations reposent d'abord sur la compatibilité technique et territoriale. Toute mise en avant payante sera clairement signalée, conformément à notre politique de transparence."
+    }
+  },
+  {
+    "position": 16,
+    "category": "particuliers",
+    "question": {
+      "fr": "Que deviennent les données de mon logement ?"
+    },
+    "answer": {
+      "fr": "Les données saisies dans les simulateurs restent dans votre navigateur. Celles transmises via un formulaire ne servent qu'à traiter votre demande et ne sont jamais partagées avec un professionnel sans votre accord. Consultez notre politique de confidentialité."
+    }
+  },
+  {
+    "position": 17,
+    "category": "particuliers",
+    "question": {
+      "fr": "Tomoie est-il disponible hors de France ?"
+    },
+    "answer": {
+      "fr": "Le lancement se fait en France. Une extension européenne est prévue une fois les données, partenaires et processus validés, avec l'adaptation des référentiels, des règles d'aides et des contenus à chaque marché."
+    }
+  }
+]

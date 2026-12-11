@@ -1,0 +1,38 @@
+[
+    { "label": { "fr": "Accueil" }, "url": "/", "icon": "fa fa-home", "submenu": [] },
+    {
+        "label": { "fr": "Simulateurs" },
+        "url": "/simulateurs",
+        "icon": "fa fa-sliders",
+        "submenu": [
+            { "label": { "fr": "Vulnérabilité énergétique" }, "url": "/simulateurs/vulnerabilite-energetique" },
+            { "label": { "fr": "Coût des travaux & matériaux" }, "url": "/simulateurs/cout-travaux-materiaux" },
+            { "label": { "fr": "Tous les simulateurs" }, "url": "/simulateurs" }
+        ]
+    },
+    {
+        "label": { "fr": "Vos projets" },
+        "url": "/travaux",
+        "icon": "fa fa-home",
+        "submenu": [
+            { "label": { "fr": "Rénovation énergétique" }, "url": "/travaux" },
+            { "label": { "fr": "Construction neuve" }, "url": "/construction-neuve" },
+            { "label": { "fr": "Comment ça marche" }, "url": "/comment-ca-marche" }
+        ]
+    },
+    { "label": { "fr": "Annuaire des pros" }, "url": "/annuaire", "icon": "fa fa-address-book", "submenu": [] },
+    {
+        "label": { "fr": "Espace professionnels" },
+        "url": "/professionnels",
+        "icon": "fa fa-briefcase",
+        "submenu": [
+            { "label": { "fr": "Constructeurs & artisans" }, "url": "/professionnels" },
+            { "label": { "fr": "Fournisseurs de matériaux" }, "url": "/fournisseurs" },
+            { "label": { "fr": "Aienova Nexus Daimyo" }, "url": "/aienova-nexus-daimyo" },
+            { "label": { "fr": "Devenir partenaire" }, "url": "/devenir-partenaire" }
+        ]
+    },
+    { "label": { "fr": "Blog & conseils" }, "url": "/blog", "icon": "fa fa-newspaper-o", "submenu": [] },
+    { "label": { "fr": "À propos" }, "url": "/a-propos", "icon": "fa fa-info-circle", "submenu": [] },
+    { "label": { "fr": "Contact" }, "url": "/contact", "icon": "fa fa-envelope", "submenu": [] }
+]

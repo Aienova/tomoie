@@ -1,0 +1,146 @@
+{
+  "categories": [
+    {
+      "key": "reglementation",
+      "label": {
+        "fr": "Réglementation & DPE"
+      }
+    },
+    {
+      "key": "isolation",
+      "label": {
+        "fr": "Isolation"
+      }
+    },
+    {
+      "key": "chauffage",
+      "label": {
+        "fr": "Chauffage"
+      }
+    },
+    {
+      "key": "renovation",
+      "label": {
+        "fr": "Rénovation"
+      }
+    },
+    {
+      "key": "materiaux",
+      "label": {
+        "fr": "Matériaux"
+      }
+    },
+    {
+      "key": "financement",
+      "label": {
+        "fr": "Financement"
+      }
+    },
+    {
+      "key": "construction",
+      "label": {
+        "fr": "Construction neuve"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "slug": "dpe-comprendre-etiquettes",
+      "url": "/blog/dpe-comprendre-etiquettes",
+      "category": "reglementation",
+      "date": "2026-11-28",
+      "readingMinutes": 6,
+      "image": "/src/app/media/images/pexels/loan-documents.jpg",
+      "title": {
+        "fr": "DPE : comprendre les étiquettes A à G et ce qu'elles changent pour votre logement"
+      },
+      "excerpt": {
+        "fr": "Double seuil énergie/climat, calendrier d'interdiction de location, valeur du bien : ce qu'il faut savoir avant d'engager des travaux."
+      }
+    },
+    {
+      "slug": "isolation-combles-geste-rentable",
+      "url": "/blog/isolation-combles-geste-rentable",
+      "category": "isolation",
+      "date": "2026-11-14",
+      "readingMinutes": 5,
+      "image": "/src/app/media/images/pexels/attic-insulation.jpg",
+      "title": {
+        "fr": "Isolation des combles : pourquoi c'est souvent le premier geste à faire"
+      },
+      "excerpt": {
+        "fr": "La toiture concentre une part importante des pertes de chaleur. Matériaux, épaisseurs, coûts indicatifs : le point complet."
+      }
+    },
+    {
+      "slug": "pompe-a-chaleur-air-eau-pour-qui",
+      "url": "/blog/pompe-a-chaleur-air-eau-pour-qui",
+      "category": "chauffage",
+      "date": "2026-10-30",
+      "readingMinutes": 6,
+      "image": "/src/app/media/images/pexels/heat-pump.jpg",
+      "title": {
+        "fr": "Pompe à chaleur air/eau : pour quelles maisons est-ce vraiment pertinent ?"
+      },
+      "excerpt": {
+        "fr": "Émetteurs, isolation, climat, dimensionnement : les conditions pour qu'une PAC tienne ses promesses."
+      }
+    },
+    {
+      "slug": "renovation-ampleur-ou-par-etapes",
+      "url": "/blog/renovation-ampleur-ou-par-etapes",
+      "category": "renovation",
+      "date": "2026-10-16",
+      "readingMinutes": 7,
+      "image": "/src/app/media/images/pexels/renovation-worker.jpg",
+      "title": {
+        "fr": "Rénovation d'ampleur ou par étapes : comment choisir ?"
+      },
+      "excerpt": {
+        "fr": "Tout faire en une fois ou étaler les travaux ? Les critères pour décider, et les pièges à éviter."
+      }
+    },
+    {
+      "slug": "choisir-materiaux-isolants",
+      "url": "/blog/choisir-materiaux-isolants",
+      "category": "materiaux",
+      "date": "2026-10-02",
+      "readingMinutes": 6,
+      "image": "/src/app/media/images/pexels/insulation-materials.jpg",
+      "title": {
+        "fr": "Choisir ses isolants : minéraux, synthétiques ou biosourcés ?"
+      },
+      "excerpt": {
+        "fr": "Performance d'hiver, confort d'été, humidité, bilan carbone et budget : un comparatif pour faire le bon choix."
+      }
+    },
+    {
+      "slug": "financer-sa-renovation-aides",
+      "url": "/blog/financer-sa-renovation-aides",
+      "category": "financement",
+      "date": "2026-09-18",
+      "readingMinutes": 6,
+      "image": "/src/app/media/images/pexels/energy-bill.jpg",
+      "title": {
+        "fr": "Financer sa rénovation énergétique : les dispositifs à connaître"
+      },
+      "excerpt": {
+        "fr": "MaPrimeRénov', CEE, éco-PTZ, TVA réduite, aides locales : panorama des pistes de financement à vérifier pour votre projet."
+      }
+    },
+    {
+      "slug": "construire-neuf-re2020",
+      "url": "/blog/construire-neuf-re2020",
+      "category": "construction",
+      "date": "2026-09-04",
+      "readingMinutes": 5,
+      "image": "/src/app/media/images/pexels/new-construction.jpg",
+      "title": {
+        "fr": "Construire neuf : ce que la RE2020 change pour votre maison"
+      },
+      "excerpt": {
+        "fr": "Besoin bioclimatique, consommation, carbone et confort d'été : les exigences de la réglementation environnementale."
+      }
+    }
+  ]
+}

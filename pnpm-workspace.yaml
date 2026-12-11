@@ -1,0 +1,15 @@
+allowBuilds:
+  unrs-resolver: true
+
+# The project is built both from Windows and from WSL (/mnt/c/...): install the native binaries
+# (lightningcss, Tailwind oxide, Next SWC...) for both platforms so one node_modules works in each.
+supportedArchitectures:
+  os:
+    - current
+    - win32
+    - linux
+  cpu:
+    - current
+    - x64
+  libc:
+    - glibc

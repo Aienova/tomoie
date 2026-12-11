@@ -1,0 +1,9 @@
+# next.config.ts sets trailingSlash: true, so this static export creates a real <page>/index.html
+# for every page — the standard structure Apache serves natively for both "/<page>" (it adds the
+# trailing slash itself, the default mod_dir behavior) and "/<page>/" (serves the index.html
+# directly). No custom rewrite rules are needed for routing.
+
+# Serves the site's own 404 page (built from src/app/not-found.tsx) for any URL that doesn't
+# exist as a static file — static export only pre-builds the exact pages listed in pages.json, so
+# every other path would otherwise fall through to the host's generic error page.
+ErrorDocument 404 /404.html

@@ -1,0 +1,9 @@
+# These .txt files hold visitor personal data (name, email, phone) submitted through the contact
+# form — block all direct web access. Only contact.php (running on the server) should ever read
+# or write here.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

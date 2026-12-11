@@ -1,0 +1,3808 @@
+[
+  {
+    "slug": "home",
+    "title": {
+      "fr": "Accueil"
+    },
+    "url": "/",
+    "description": {
+      "fr": "Tomoie, la plateforme de la construction et de la rénovation énergétique : simulez la vulnérabilité de votre logement, estimez vos travaux et trouvez les bons professionnels."
+    },
+    "isHomePage": true,
+    "structure": [
+      {
+        "fragment": "tomoie-banner-hero",
+        "type": "banner",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "logo": "/src/app/media/images/logo.png",
+        "headline": {
+          "fr": "Rénover ou construire performant, au bon coût, avec les bons professionnels"
+        },
+        "images": [
+          "/src/app/media/images/pexels/house-solar-roof.jpg",
+          "/src/app/media/images/pexels/eco-house.jpg",
+          "/src/app/media/images/pexels/old-stone-house.jpg",
+          "/src/app/media/images/pexels/new-construction.jpg"
+        ],
+        "imageDuration": 7000,
+        "slideDuration": 5000,
+        "imageOpacity": 0.24,
+        "slides": [
+          {
+            "fr": "Votre logement a-t-il vraiment besoin d'une rénovation ? Faites le test."
+          },
+          {
+            "fr": "Comparez les scénarios de travaux, les matériaux et leurs coûts."
+          },
+          {
+            "fr": "Trouvez des artisans, constructeurs et fournisseurs près de chez vous."
+          },
+          {
+            "fr": "De la première simulation au suivi du chantier, un seul parcours."
+          }
+        ],
+        "ctas": [
+          {
+            "label": {
+              "fr": "Tester ma vulnérabilité énergétique"
+            },
+            "url": "/simulateurs/vulnerabilite-energetique",
+            "icon": "fa fa-bolt"
+          },
+          {
+            "label": {
+              "fr": "Estimer mes travaux"
+            },
+            "url": "/simulateurs/cout-travaux-materiaux",
+            "icon": "fa fa-calculator"
+          }
+        ],
+        "chips": [
+          {
+            "icon": "fa fa-check-circle",
+            "label": {
+              "fr": "Gratuit et sans inscription"
+            }
+          },
+          {
+            "icon": "fa fa-clock-o",
+            "label": {
+              "fr": "Résultat en 3 minutes"
+            }
+          },
+          {
+            "icon": "fa fa-map-marker",
+            "label": {
+              "fr": "Adapté à votre région"
+            }
+          },
+          {
+            "icon": "fa fa-lock",
+            "label": {
+              "fr": "Vos données restent chez vous"
+            }
+          }
+        ],
+        "scrollHintLabel": {
+          "fr": "Découvrir Tomoie"
+        }
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Une plateforme, quatre publics"
+        },
+        "breadcumbTitle": {
+          "fr": "Pour qui ?"
+        },
+        "columns": 4,
+        "items": [
+          {
+            "icon": "fa fa-home",
+            "color": "blue",
+            "title": {
+              "fr": "Propriétaires"
+            },
+            "description": {
+              "fr": "Comprendre les besoins de votre logement, comparer les scénarios et préparer le financement."
+            },
+            "url": "/comment-ca-marche"
+          },
+          {
+            "icon": "fa fa-wrench",
+            "color": "orange",
+            "title": {
+              "fr": "Constructeurs & artisans"
+            },
+            "description": {
+              "fr": "Recevoir des demandes qualifiées, chiffrer et suivre vos chantiers."
+            },
+            "url": "/professionnels"
+          },
+          {
+            "icon": "fa fa-cubes",
+            "color": "teal",
+            "title": {
+              "fr": "Fournisseurs"
+            },
+            "description": {
+              "fr": "Valoriser les matériaux adaptés aux régions et aux chantiers."
+            },
+            "url": "/fournisseurs"
+          },
+          {
+            "icon": "fa fa-building",
+            "color": "sun",
+            "title": {
+              "fr": "Aienova Nexus Daimyo"
+            },
+            "description": {
+              "fr": "L'environnement professionnel premium pour les structures de plus grande taille."
+            },
+            "url": "/aienova-nexus-daimyo"
+          }
+        ],
+        "description": {
+          "fr": "Tomoie transforme un projet immobilier en parcours de décision clair, chiffré et accompagné."
+        }
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Votre logement a-t-il vraiment besoin d'une rénovation ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Vulnérabilité"
+        },
+        "description": {
+          "fr": "Le simulateur de vulnérabilité énergétique croise votre territoire (zone climatique, altitude, chaleur estivale), votre bâti (époque, isolation, menuiseries, ventilation) et vos usages. Vous obtenez votre carte de vulnérabilité sur quatre axes, une étiquette énergie estimée, un verdict clair — rénovation d'ampleur, ciblée ou simples optimisations — et vos priorités de travaux dans le bon ordre."
+        },
+        "image": "/src/app/media/images/pexels/thermal-imaging.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Lancer le diagnostic gratuit"
+          },
+          "url": "/simulateurs/vulnerabilite-energetique"
+        }
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Combien vont coûter vos travaux, et avec quels matériaux ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Coûts & matériaux"
+        },
+        "description": {
+          "fr": "Choisissez vos lots de travaux — isolation des combles, des murs, fenêtres, ventilation, pompe à chaleur, solaire — et comparez les matériaux : laine de verre, ouate de cellulose, fibre de bois, PVC, bois-alu... Tomoie calcule les quantités à prévoir, une fourchette de prix ajustée à votre région, les économies attendues et les aides à vérifier."
+        },
+        "image": "/src/app/media/images/pexels/building-materials.jpg",
+        "direction": "right",
+        "cta": {
+          "label": {
+            "fr": "Estimer mes travaux"
+          },
+          "url": "/simulateurs/cout-travaux-materiaux"
+        }
+      },
+      {
+        "fragment": "tomoie-steps",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Comment ça marche ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Parcours"
+        },
+        "layout": "timeline",
+        "items": [
+          {
+            "title": {
+              "fr": "Collecter"
+            },
+            "description": {
+              "fr": "Adresse, caractéristiques du bien, architecture et objectifs."
+            }
+          },
+          {
+            "title": {
+              "fr": "Analyser"
+            },
+            "description": {
+              "fr": "Contexte climatique, vulnérabilités et besoins du logement."
+            }
+          },
+          {
+            "title": {
+              "fr": "Simuler"
+            },
+            "description": {
+              "fr": "Scénarios techniques, estimations de coûts et gains attendus."
+            }
+          },
+          {
+            "title": {
+              "fr": "Connecter"
+            },
+            "description": {
+              "fr": "Professionnels qualifiés et catalogue fournisseurs de votre région."
+            }
+          },
+          {
+            "title": {
+              "fr": "Accompagner"
+            },
+            "description": {
+              "fr": "Dossier de synthèse, échanges et suivi du chantier."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Une donnée saisie une fois alimente l'analyse, la simulation, la mise en relation et le suivi."
+        },
+        "cta": {
+          "label": {
+            "fr": "Découvrir le parcours complet"
+          },
+          "url": "/comment-ca-marche"
+        }
+      },
+      {
+        "fragment": "tomoie-mosaic",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "items": [
+          {
+            "image": "/src/app/media/images/pexels/attic-insulation.jpg",
+            "label": {
+              "fr": "Isolation des combles"
+            },
+            "url": "/travaux",
+            "size": "large"
+          },
+          {
+            "image": "/src/app/media/images/pexels/wall-insulation.jpg",
+            "label": {
+              "fr": "Isolation des murs"
+            },
+            "url": "/travaux"
+          },
+          {
+            "image": "/src/app/media/images/pexels/window-installation.jpg",
+            "label": {
+              "fr": "Fenêtres"
+            },
+            "url": "/travaux"
+          },
+          {
+            "image": "/src/app/media/images/pexels/heat-pump.jpg",
+            "label": {
+              "fr": "Pompe à chaleur"
+            },
+            "url": "/travaux"
+          },
+          {
+            "image": "/src/app/media/images/pexels/solar-panels.jpg",
+            "label": {
+              "fr": "Solaire"
+            },
+            "url": "/travaux"
+          },
+          {
+            "image": "/src/app/media/images/pexels/new-construction.jpg",
+            "label": {
+              "fr": "Construction neuve"
+            },
+            "url": "/construction-neuve"
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Les bons professionnels, près de chez vous"
+        },
+        "breadcumbTitle": {
+          "fr": "Annuaire"
+        },
+        "description": {
+          "fr": "Constructeurs, entreprises de rénovation, artisans, bureaux d'études et fournisseurs de matériaux : filtrez par région, spécialité et qualification, puis demandez un devis. Chaque fiche affiche ses zones d'intervention, ses spécialités et ses qualifications déclarées."
+        },
+        "image": "/src/app/media/images/pexels/contractor-handshake.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Parcourir l'annuaire"
+          },
+          "url": "/annuaire"
+        }
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "La confiance au cœur de la mise en relation"
+        },
+        "breadcumbTitle": {
+          "fr": "Confiance"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-shield",
+            "color": "blue",
+            "title": {
+              "fr": "Entreprises vérifiées"
+            },
+            "description": {
+              "fr": "Contrôles administratifs et assurances, qualifications pertinentes, références et zones d'intervention."
+            }
+          },
+          {
+            "icon": "fa fa-file-text-o",
+            "color": "teal",
+            "title": {
+              "fr": "Matériaux documentés"
+            },
+            "description": {
+              "fr": "Fiches techniques, performances déclarées, certifications et compatibilité avec l'usage."
+            }
+          },
+          {
+            "icon": "fa fa-lightbulb-o",
+            "color": "orange",
+            "title": {
+              "fr": "Recommandations explicables"
+            },
+            "description": {
+              "fr": "Chaque solution proposée affiche ses hypothèses et ses limites."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-blog-list",
+        "type": "blog",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Conseils & actualités"
+        },
+        "breadcumbTitle": {
+          "fr": "Blog"
+        },
+        "description": {
+          "fr": "Guides simples pour comprendre le DPE, choisir ses matériaux, financer ses travaux et construire performant."
+        },
+        "limit": 3,
+        "showFilters": false,
+        "cta": {
+          "label": {
+            "fr": "Tous les articles"
+          },
+          "url": "/blog"
+        },
+        "allLabel": {
+          "fr": "Tous les articles"
+        },
+        "readMoreLabel": {
+          "fr": "Lire l'article"
+        },
+        "minutesLabel": {
+          "fr": "min de lecture"
+        }
+      },
+      {
+        "fragment": "tomoie-text-button",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Prêt à rendre votre projet plus lisible ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Commencer"
+        },
+        "description": {
+          "fr": "En 3 minutes, sachez si votre logement a besoin d'une rénovation d'ampleur et par où commencer."
+        },
+        "button": {
+          "label": {
+            "fr": "Lancer ma simulation"
+          },
+          "url": "/simulateurs/vulnerabilite-energetique"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "simulators",
+    "title": {
+      "fr": "Simulateurs"
+    },
+    "url": "/simulateurs",
+    "description": {
+      "fr": "Les simulateurs gratuits Tomoie : vulnérabilité énergétique de votre logement et coût des travaux et matériaux."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Simuler avant de s'engager"
+        },
+        "breadcumbTitle": {
+          "fr": "Simulateurs"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-mosaic",
+            "type": "grid",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "items": [
+              {
+                "image": "/src/app/media/images/pexels/thermal-imaging.jpg",
+                "label": {
+                  "fr": "Vulnérabilité énergétique"
+                },
+                "url": "/simulateurs/vulnerabilite-energetique",
+                "size": "large"
+              },
+              {
+                "image": "/src/app/media/images/pexels/building-materials.jpg",
+                "label": {
+                  "fr": "Coût des travaux & matériaux"
+                },
+                "url": "/simulateurs/cout-travaux-materiaux"
+              },
+              {
+                "image": "/src/app/media/images/pexels/architect-plans.jpg",
+                "label": {
+                  "fr": "Construction neuve"
+                },
+                "url": "/construction-neuve"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Deux outils complémentaires"
+        },
+        "breadcumbTitle": {
+          "fr": "Les outils"
+        },
+        "columns": 2,
+        "items": [
+          {
+            "icon": "fa fa-thermometer-half",
+            "color": "orange",
+            "title": {
+              "fr": "Vulnérabilité énergétique"
+            },
+            "description": {
+              "fr": "Votre logement a-t-il vraiment besoin d'une rénovation plus importante ? Carte de vulnérabilité, étiquette estimée, verdict et priorités."
+            },
+            "url": "/simulateurs/vulnerabilite-energetique"
+          },
+          {
+            "icon": "fa fa-calculator",
+            "color": "blue",
+            "title": {
+              "fr": "Coût des travaux & matériaux"
+            },
+            "description": {
+              "fr": "Lots de travaux, matériaux comparés, quantités, budget régional, économies et aides à vérifier."
+            },
+            "url": "/simulateurs/cout-travaux-materiaux"
+          }
+        ],
+        "description": {
+          "fr": "Les deux simulateurs partagent vos réponses : ce que vous saisissez dans l'un pré-remplit l'autre."
+        }
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Les variables prises en compte"
+        },
+        "breadcumbTitle": {
+          "fr": "Variables"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-map-marker",
+            "title": {
+              "fr": "Géolocalisation"
+            },
+            "description": {
+              "fr": "Département, zone climatique RT/RE et indice de prix régional."
+            }
+          },
+          {
+            "icon": "fa fa-arrows-alt",
+            "title": {
+              "fr": "Surface"
+            },
+            "description": {
+              "fr": "Surface habitable, niveaux et emprise pour estimer les quantités."
+            }
+          },
+          {
+            "icon": "fa fa-building-o",
+            "title": {
+              "fr": "Architecture"
+            },
+            "description": {
+              "fr": "Maison ou appartement, position dans l'immeuble, époque de construction."
+            }
+          },
+          {
+            "icon": "fa fa-cubes",
+            "title": {
+              "fr": "Matériaux"
+            },
+            "description": {
+              "fr": "Isolants minéraux, synthétiques ou biosourcés, menuiseries, équipements."
+            }
+          },
+          {
+            "icon": "fa fa-sun-o",
+            "title": {
+              "fr": "Climat"
+            },
+            "description": {
+              "fr": "Rigueur hivernale, altitude, risque de surchauffe et d'humidité."
+            }
+          },
+          {
+            "icon": "fa fa-fire",
+            "title": {
+              "fr": "Usages"
+            },
+            "description": {
+              "fr": "Énergie de chauffage, âge des équipements, facture, ressenti au quotidien."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Les estimations sont des aides à la décision : elles devront être confirmées par les diagnostics, études et devis des professionnels compétents."
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "vulnerability-simulator",
+    "title": {
+      "fr": "Simulateur de vulnérabilité énergétique"
+    },
+    "url": "/simulateurs/vulnerabilite-energetique",
+    "description": {
+      "fr": "Votre logement a-t-il vraiment besoin d'une rénovation ? Évaluez gratuitement sa vulnérabilité énergétique : climat, bâti, énergie, risques, étiquette estimée et priorités de travaux."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Vulnérabilité énergétique de votre logement"
+        },
+        "breadcumbTitle": {
+          "fr": "Simulateur"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-vulnerability-simulator",
+        "type": "simulator",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Votre logement a-t-il vraiment besoin d'une rénovation ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Questionnaire"
+        },
+        "description": {
+          "fr": "Répondez à une quinzaine de questions simples. Tomoie dresse votre carte de vulnérabilité énergétique et vous dit si une rénovation d'ampleur est justifiée — et par quoi commencer."
+        },
+        "labels": {
+          "progress": {
+            "fr": "Progression du questionnaire"
+          },
+          "step1": {
+            "fr": "Localisation"
+          },
+          "step2": {
+            "fr": "Bâti & enveloppe"
+          },
+          "step3": {
+            "fr": "Énergie & usages"
+          },
+          "stepResult": {
+            "fr": "Votre analyse"
+          },
+          "department": {
+            "fr": "Département"
+          },
+          "altitude": {
+            "fr": "Altitude"
+          },
+          "housingType": {
+            "fr": "Type de logement"
+          },
+          "surface": {
+            "fr": "Surface habitable (m²)"
+          },
+          "climateZone": {
+            "fr": "Zone climatique"
+          },
+          "period": {
+            "fr": "Année de construction"
+          },
+          "roof": {
+            "fr": "Toiture / combles"
+          },
+          "walls": {
+            "fr": "Murs"
+          },
+          "floor": {
+            "fr": "Plancher bas"
+          },
+          "windows": {
+            "fr": "Fenêtres"
+          },
+          "ventilation": {
+            "fr": "Ventilation"
+          },
+          "energy": {
+            "fr": "Énergie de chauffage principale"
+          },
+          "heatingAge": {
+            "fr": "Âge du système de chauffage"
+          },
+          "knownLabel": {
+            "fr": "Étiquette DPE actuelle (si connue)"
+          },
+          "knownLabelNone": {
+            "fr": "Je ne la connais pas"
+          },
+          "signs": {
+            "fr": "Ce que vous constatez au quotidien"
+          },
+          "humiditySigns": {
+            "fr": "Traces d'humidité, moisissures ou condensation"
+          },
+          "draftSigns": {
+            "fr": "Courants d'air, parois froides"
+          },
+          "overheatingSigns": {
+            "fr": "Logement trop chaud en été"
+          },
+          "previous": {
+            "fr": "Précédent"
+          },
+          "next": {
+            "fr": "Suivant"
+          },
+          "seeResults": {
+            "fr": "Voir mon analyse"
+          },
+          "verdictKicker": {
+            "fr": "Verdict Tomoie"
+          },
+          "verdict-deep": {
+            "fr": "Une rénovation d'ampleur est recommandée"
+          },
+          "verdict-deep-text": {
+            "fr": "Votre logement cumule plusieurs points faibles : traiter l'ensemble (enveloppe, ventilation, chauffage) en une opération coordonnée permettra de gagner plusieurs classes et d'éviter les travaux incohérents. Un audit énergétique est vivement conseillé."
+          },
+          "verdict-targeted": {
+            "fr": "Une rénovation ciblée par étapes est pertinente"
+          },
+          "verdict-targeted-text": {
+            "fr": "Votre logement présente des faiblesses identifiées mais pas généralisées : quelques travaux bien ordonnés, en commençant par l'enveloppe, devraient améliorer nettement le confort et la facture."
+          },
+          "verdict-light": {
+            "fr": "Pas de rénovation lourde nécessaire"
+          },
+          "verdict-light-text": {
+            "fr": "Votre logement semble déjà correctement protégé. Des optimisations légères (réglages, entretien, petits travaux) suffisent généralement à maintenir sa performance."
+          },
+          "mapTitle": {
+            "fr": "Votre carte de vulnérabilité"
+          },
+          "mapLegend": {
+            "fr": "A = vulnérabilité faible · G = vulnérabilité forte. La barre indique le score de 0 à 100 sur chaque axe."
+          },
+          "axisClimate": {
+            "fr": "Climat & territoire"
+          },
+          "axisEnvelope": {
+            "fr": "Bâti & enveloppe"
+          },
+          "axisEnergy": {
+            "fr": "Usages & énergie"
+          },
+          "axisRisks": {
+            "fr": "Exposition aux risques"
+          },
+          "labelTitle": {
+            "fr": "Étiquette énergie estimée"
+          },
+          "today": {
+            "fr": "Aujourd'hui"
+          },
+          "afterWorks": {
+            "fr": "Après rénovation"
+          },
+          "primaryEnergy": {
+            "fr": "Énergie primaire"
+          },
+          "emissions": {
+            "fr": "Émissions"
+          },
+          "bill": {
+            "fr": "Facture estimée"
+          },
+          "billAfter": {
+            "fr": "Facture après rénovation"
+          },
+          "knownLabelMatch": {
+            "fr": "Notre estimation est cohérente avec l'étiquette de votre DPE."
+          },
+          "knownLabelGap": {
+            "fr": "Notre estimation s'écarte de votre DPE : les hypothèses statistiques ne remplacent pas un diagnostic. Fiez-vous au DPE officiel et faites réaliser un audit."
+          },
+          "rentalWarning": {
+            "fr": "Logement mis en location ? Les logements classés G ne peuvent plus être proposés à la location depuis 2025 ; ce sera le cas des F en 2028 et des E en 2034."
+          },
+          "recommendationsTitle": {
+            "fr": "Vos priorités de travaux"
+          },
+          "recoRoof": {
+            "fr": "Isoler la toiture ou les combles"
+          },
+          "recoRoof-text": {
+            "fr": "C'est le premier poste de déperditions (25 à 30 % dans une maison non isolée) et souvent le geste le plus rentable."
+          },
+          "recoWalls": {
+            "fr": "Isoler les murs"
+          },
+          "recoWalls-text": {
+            "fr": "Par l'extérieur pour traiter les ponts thermiques, ou par l'intérieur si la façade doit être préservée : 20 à 25 % des pertes."
+          },
+          "recoVentilation": {
+            "fr": "Installer ou améliorer la ventilation"
+          },
+          "recoVentilation-text": {
+            "fr": "Indispensable dès que l'on isole : une VMC protège le bâti de l'humidité et la santé des occupants."
+          },
+          "recoWindows": {
+            "fr": "Remplacer les menuiseries"
+          },
+          "recoWindows-text": {
+            "fr": "Des fenêtres performantes réduisent les pertes (10 à 15 %) et suppriment les sensations de paroi froide."
+          },
+          "recoFloor": {
+            "fr": "Isoler le plancher bas"
+          },
+          "recoFloor-text": {
+            "fr": "Par la cave ou le vide sanitaire : un gain de confort immédiat pour 7 à 10 % des pertes."
+          },
+          "recoHeating": {
+            "fr": "Remplacer le système de chauffage — après l'isolation"
+          },
+          "recoHeating-text": {
+            "fr": "Une fois l'enveloppe traitée, un générateur plus petit et plus sobre (pompe à chaleur, biomasse) suffira : moins cher à l'achat et à l'usage."
+          },
+          "recoSummer": {
+            "fr": "Anticiper le confort d'été"
+          },
+          "recoSummer-text": {
+            "fr": "Protections solaires extérieures, isolants à fort déphasage en toiture, ventilation nocturne : votre territoire est exposé à la surchauffe."
+          },
+          "recoHumidity": {
+            "fr": "Faire diagnostiquer l'humidité en priorité"
+          },
+          "recoHumidity-text": {
+            "fr": "Avant d'isoler, identifiez l'origine de l'humidité (remontées capillaires, infiltrations, ventilation) pour ne pas l'enfermer dans les parois."
+          },
+          "recoMaintain": {
+            "fr": "Entretenir et optimiser"
+          },
+          "recoMaintain-text": {
+            "fr": "Entretien annuel du chauffage, régulation et programmation, purge des radiateurs : de petits gestes pour conserver la performance."
+          },
+          "ctaCosts": {
+            "fr": "Estimer le coût des travaux"
+          },
+          "ctaDirectory": {
+            "fr": "Trouver un professionnel près de chez moi"
+          },
+          "restart": {
+            "fr": "Recommencer"
+          },
+          "disclaimer": {
+            "fr": "Estimation indicative fondée sur des données statistiques par zone climatique et époque de construction. Elle ne remplace ni un DPE, ni un audit énergétique, ni une étude thermique. Vos réponses restent dans votre navigateur."
+          }
+        },
+        "costSimulatorUrl": "/simulateurs/cout-travaux-materiaux",
+        "directoryUrl": "/annuaire"
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "La carte de vulnérabilité : le socle de l'intelligence Tomoie"
+        },
+        "breadcumbTitle": {
+          "fr": "Méthode"
+        },
+        "columns": 4,
+        "items": [
+          {
+            "icon": "fa fa-globe",
+            "color": "blue",
+            "title": {
+              "fr": "Climat & territoire"
+            },
+            "description": {
+              "fr": "Zone climatique, températures, humidité, altitude et exposition à la chaleur estivale."
+            }
+          },
+          {
+            "icon": "fa fa-home",
+            "color": "cyan",
+            "title": {
+              "fr": "Bâti & enveloppe"
+            },
+            "description": {
+              "fr": "Époque, typologie, isolation de la toiture, des murs et du plancher, menuiseries."
+            }
+          },
+          {
+            "icon": "fa fa-bolt",
+            "color": "sun",
+            "title": {
+              "fr": "Usages & énergie"
+            },
+            "description": {
+              "fr": "Énergie de chauffage, âge du système, consommation et émissions estimées."
+            }
+          },
+          {
+            "icon": "fa fa-exclamation-triangle",
+            "color": "orange",
+            "title": {
+              "fr": "Exposition aux risques"
+            },
+            "description": {
+              "fr": "Humidité, surchauffe estivale et poids de la facture énergétique."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Une lecture territoriale pour prioriser les travaux — sans jamais étiqueter un ménage."
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "message": {
+          "fr": "Vous connaissez vos priorités ? Chiffrez maintenant vos travaux et vos matériaux."
+        },
+        "button": {
+          "label": {
+            "fr": "Estimer mes travaux"
+          },
+          "url": "/simulateurs/cout-travaux-materiaux"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "cost-simulator",
+    "title": {
+      "fr": "Simulateur de coûts des travaux et matériaux"
+    },
+    "url": "/simulateurs/cout-travaux-materiaux",
+    "description": {
+      "fr": "Estimez le coût de vos travaux de rénovation énergétique et les matériaux nécessaires : isolation, fenêtres, VMC, pompe à chaleur, solaire, avec prix régionaux et économies attendues."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Coût des travaux & matériaux"
+        },
+        "breadcumbTitle": {
+          "fr": "Simulateur"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-cost-simulator",
+        "type": "simulator",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Combien vont coûter vos travaux ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Estimation"
+        },
+        "description": {
+          "fr": "Sélectionnez vos lots de travaux, comparez les matériaux et obtenez une fourchette de budget adaptée à votre région, les quantités à prévoir et les économies attendues."
+        },
+        "labels": {
+          "dwellingTitle": {
+            "fr": "Votre logement"
+          },
+          "department": {
+            "fr": "Département"
+          },
+          "housingType": {
+            "fr": "Type de logement"
+          },
+          "house": {
+            "fr": "Maison individuelle"
+          },
+          "apartment": {
+            "fr": "Appartement"
+          },
+          "surface": {
+            "fr": "Surface habitable (m²)"
+          },
+          "levels": {
+            "fr": "Niveaux chauffés"
+          },
+          "levels1": {
+            "fr": "Plain-pied"
+          },
+          "levels2": {
+            "fr": "2 niveaux"
+          },
+          "levels3": {
+            "fr": "3 niveaux"
+          },
+          "annualBill": {
+            "fr": "Facture d'énergie annuelle (€) — facultatif"
+          },
+          "priceIndex": {
+            "fr": "indice de prix régional"
+          },
+          "family-envelope": {
+            "fr": "Isolation & menuiseries"
+          },
+          "family-systems": {
+            "fr": "Ventilation, chauffage & eau chaude"
+          },
+          "family-production": {
+            "fr": "Production d'énergie"
+          },
+          "material": {
+            "fr": "Matériau / équipement"
+          },
+          "quantity": {
+            "fr": "Quantité"
+          },
+          "power": {
+            "fr": "Puissance"
+          },
+          "summaryTitle": {
+            "fr": "Votre estimation"
+          },
+          "emptySelection": {
+            "fr": "Cochez au moins un lot de travaux pour obtenir une estimation."
+          },
+          "totalTtc": {
+            "fr": "Budget estimé TTC (fourniture et pose)"
+          },
+          "totalHt": {
+            "fr": "Hors taxes"
+          },
+          "materialsShare": {
+            "fr": "dont matériaux"
+          },
+          "savings": {
+            "fr": "Économies d'énergie estimées"
+          },
+          "payback": {
+            "fr": "Retour sur investissement"
+          },
+          "years": {
+            "fr": "ans"
+          },
+          "beforeAids": {
+            "fr": "Avant déduction des aides éventuelles. Fourchettes régionales indicatives."
+          },
+          "ctaDirectory": {
+            "fr": "Trouver des artisans et fournisseurs"
+          },
+          "detailTitle": {
+            "fr": "Détail des travaux et matériaux nécessaires"
+          },
+          "colLot": {
+            "fr": "Lot"
+          },
+          "colQuantity": {
+            "fr": "Quantité"
+          },
+          "colMaterials": {
+            "fr": "Matériaux à prévoir"
+          },
+          "colVat": {
+            "fr": "TVA"
+          },
+          "colCost": {
+            "fr": "Coût TTC"
+          },
+          "biosourced": {
+            "fr": "Biosourcé"
+          },
+          "aidsTitle": {
+            "fr": "Aides et financements à vérifier"
+          },
+          "aidsHint": {
+            "fr": "Le montant des aides dépend de vos revenus, du gain énergétique et de la date du projet. Pour mesurer ce gain,"
+          },
+          "aidsHintLink": {
+            "fr": "évaluez d'abord la vulnérabilité de votre logement."
+          },
+          "disclaimer": {
+            "fr": "Fourchettes de prix moyens constatés (fourniture et pose), ajustées par région, et quantités estimées à partir de la surface. Taux de TVA indicatifs. Seuls les devis de professionnels après visite font foi."
+          }
+        },
+        "directoryUrl": "/annuaire",
+        "vulnerabilityUrl": "/simulateurs/vulnerabilite-energetique"
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "message": {
+          "fr": "Votre budget est prêt : trouvez les artisans et fournisseurs de votre région."
+        },
+        "button": {
+          "label": {
+            "fr": "Voir l'annuaire"
+          },
+          "url": "/annuaire"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "works",
+    "title": {
+      "fr": "Rénovation énergétique"
+    },
+    "url": "/travaux",
+    "description": {
+      "fr": "Isolation des combles et des murs, fenêtres, ventilation, pompe à chaleur, solaire, rénovation d'ampleur : les solutions de rénovation énergétique et leur ordre logique."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Rénovation énergétique : les solutions"
+        },
+        "breadcumbTitle": {
+          "fr": "Rénovation"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-mosaic",
+            "type": "grid",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "items": [
+              {
+                "image": "/src/app/media/images/pexels/attic-insulation.jpg",
+                "label": {
+                  "fr": "Isolation"
+                },
+                "targetSectionKey": "isolation",
+                "size": "large"
+              },
+              {
+                "image": "/src/app/media/images/pexels/window-installation.jpg",
+                "label": {
+                  "fr": "Menuiseries"
+                },
+                "targetSectionKey": "menuiseries"
+              },
+              {
+                "image": "/src/app/media/images/pexels/ventilation.jpg",
+                "label": {
+                  "fr": "Ventilation"
+                },
+                "targetSectionKey": "ventilation"
+              },
+              {
+                "image": "/src/app/media/images/pexels/heat-pump.jpg",
+                "label": {
+                  "fr": "Chauffage"
+                },
+                "targetSectionKey": "chauffage"
+              },
+              {
+                "image": "/src/app/media/images/pexels/solar-panels.jpg",
+                "label": {
+                  "fr": "Solaire"
+                },
+                "targetSectionKey": "solaire"
+              },
+              {
+                "image": "/src/app/media/images/pexels/renovation-worker.jpg",
+                "label": {
+                  "fr": "Rénovation d'ampleur"
+                },
+                "targetSectionKey": "ampleur"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Isolation : toiture, murs et plancher"
+        },
+        "breadcumbTitle": {
+          "fr": "Isolation"
+        },
+        "description": {
+          "fr": "L'enveloppe est la priorité : la toiture concentre 25 à 30 % des déperditions d'une maison non isolée, les murs 20 à 25 % et le plancher bas 7 à 10 %. Soufflage en combles perdus, isolation des murs par l'extérieur ou par l'intérieur, isolation sous dalle : chaque technique a ses matériaux, ses coûts et ses contraintes."
+        },
+        "image": "/src/app/media/images/pexels/attic-insulation.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Chiffrer mon isolation"
+          },
+          "url": "/simulateurs/cout-travaux-materiaux"
+        },
+        "sectionKey": "isolation"
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Menuiseries : fenêtres et portes"
+        },
+        "breadcumbTitle": {
+          "fr": "Menuiseries"
+        },
+        "description": {
+          "fr": "Remplacer un simple vitrage ou un double vitrage ancien supprime l'effet de paroi froide et réduit les infiltrations. PVC, aluminium à rupture de pont thermique, bois ou mixte bois-alu : le choix dépend du budget, de l'esthétique et des règles d'urbanisme."
+        },
+        "image": "/src/app/media/images/pexels/window-installation.jpg",
+        "direction": "right",
+        "cta": {
+          "label": {
+            "fr": "Comparer les menuiseries"
+          },
+          "url": "/simulateurs/cout-travaux-materiaux"
+        },
+        "sectionKey": "menuiseries"
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Ventilation : l'indispensable compagnon de l'isolation"
+        },
+        "breadcumbTitle": {
+          "fr": "Ventilation"
+        },
+        "description": {
+          "fr": "Un logement mieux isolé est plus étanche : sans ventilation adaptée, l'humidité s'accumule. VMC simple flux hygroréglable ou double flux avec récupération de chaleur : la ventilation protège le bâti et la qualité de l'air intérieur."
+        },
+        "image": "/src/app/media/images/pexels/ventilation.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Évaluer mon risque d'humidité"
+          },
+          "url": "/simulateurs/vulnerabilite-energetique"
+        },
+        "sectionKey": "ventilation"
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Chauffage et eau chaude : en dernier, mais bien dimensionnés"
+        },
+        "breadcumbTitle": {
+          "fr": "Chauffage"
+        },
+        "description": {
+          "fr": "Pompe à chaleur air/eau, chaudière ou poêle à granulés, chauffe-eau thermodynamique : un équipement choisi après l'isolation est plus petit, moins cher et plus efficace. Sortir du fioul et des convecteurs anciens est souvent le levier le plus fort sur la facture et les émissions."
+        },
+        "image": "/src/app/media/images/pexels/heat-pump.jpg",
+        "direction": "right",
+        "cta": {
+          "label": {
+            "fr": "Estimer un nouveau chauffage"
+          },
+          "url": "/simulateurs/cout-travaux-materiaux"
+        },
+        "sectionKey": "chauffage"
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Solaire : produire une partie de son énergie"
+        },
+        "breadcumbTitle": {
+          "fr": "Solaire"
+        },
+        "description": {
+          "fr": "Panneaux photovoltaïques en autoconsommation ou chauffe-eau solaire : leur intérêt dépend de l'ensoleillement local, de l'orientation et de l'inclinaison du toit. Tomoie intègre votre zone climatique pour estimer leur pertinence."
+        },
+        "image": "/src/app/media/images/pexels/solar-panels.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Simuler une installation solaire"
+          },
+          "url": "/simulateurs/cout-travaux-materiaux"
+        },
+        "sectionKey": "solaire"
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Rénovation d'ampleur : tout traiter de façon cohérente"
+        },
+        "breadcumbTitle": {
+          "fr": "Ampleur"
+        },
+        "description": {
+          "fr": "Lorsque le logement cumule les faiblesses (étiquette F ou G, toiture et murs non isolés, chauffage ancien), une rénovation d'ampleur coordonnée permet de gagner plusieurs classes d'un coup et d'éviter les travaux incohérents. Le simulateur de vulnérabilité vous dit si c'est votre cas."
+        },
+        "image": "/src/app/media/images/pexels/renovation-worker.jpg",
+        "direction": "right",
+        "cta": {
+          "label": {
+            "fr": "Mon logement en a-t-il besoin ?"
+          },
+          "url": "/simulateurs/vulnerabilite-energetique"
+        },
+        "sectionKey": "ampleur"
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "new-build",
+    "title": {
+      "fr": "Construction neuve"
+    },
+    "url": "/construction-neuve",
+    "description": {
+      "fr": "Construire une maison neuve performante : terrain, climat local, orientation, architecture, matériaux et systèmes énergétiques, RE2020."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Construction neuve performante"
+        },
+        "breadcumbTitle": {
+          "fr": "Construction neuve"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-mosaic",
+            "type": "grid",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "items": [
+              {
+                "image": "/src/app/media/images/pexels/new-construction.jpg",
+                "label": {
+                  "fr": "Votre projet"
+                },
+                "targetSectionKey": "projet",
+                "size": "large"
+              },
+              {
+                "image": "/src/app/media/images/pexels/architect-plans.jpg",
+                "label": {
+                  "fr": "Conception"
+                },
+                "targetSectionKey": "conception"
+              },
+              {
+                "image": "/src/app/media/images/pexels/eco-house.jpg",
+                "label": {
+                  "fr": "Matériaux"
+                },
+                "targetSectionKey": "materiaux"
+              },
+              {
+                "image": "/src/app/media/images/pexels/lumber-yard.jpg",
+                "label": {
+                  "fr": "Fournisseurs"
+                },
+                "url": "/fournisseurs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Partir d'un terrain et d'un programme"
+        },
+        "breadcumbTitle": {
+          "fr": "Votre projet"
+        },
+        "description": {
+          "fr": "Tomoie part de votre terrain et de votre programme : climat local, orientation, ensoleillement, contraintes du site. Ces données orientent dès l'esquisse l'architecture, l'enveloppe, les matériaux et les systèmes énergétiques — et préparent les échanges avec votre constructeur."
+        },
+        "image": "/src/app/media/images/pexels/new-construction.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Parler de mon projet"
+          },
+          "url": "/contact"
+        },
+        "sectionKey": "projet"
+      },
+      {
+        "fragment": "tomoie-steps",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "De l'idée à la remise des clés"
+        },
+        "breadcumbTitle": {
+          "fr": "Conception"
+        },
+        "layout": "grid",
+        "items": [
+          {
+            "title": {
+              "fr": "Décrire le terrain"
+            },
+            "description": {
+              "fr": "Adresse, surface, orientation, pente, contraintes d'urbanisme."
+            }
+          },
+          {
+            "title": {
+              "fr": "Définir le programme"
+            },
+            "description": {
+              "fr": "Surface, nombre de pièces, niveaux, budget cible."
+            }
+          },
+          {
+            "title": {
+              "fr": "Simuler l'enveloppe"
+            },
+            "description": {
+              "fr": "Climat local, compacité, isolation, apports solaires et confort d'été."
+            }
+          },
+          {
+            "title": {
+              "fr": "Choisir matériaux et systèmes"
+            },
+            "description": {
+              "fr": "Bois, biosourcés, bétons bas carbone ; pompe à chaleur, solaire."
+            }
+          },
+          {
+            "title": {
+              "fr": "Consulter les constructeurs"
+            },
+            "description": {
+              "fr": "Demandes qualifiées auprès de constructeurs de votre région."
+            }
+          },
+          {
+            "title": {
+              "fr": "Suivre le chantier"
+            },
+            "description": {
+              "fr": "Jalons, échanges, photos et documents au même endroit."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "RE2020 : carbone, énergie et confort d'été"
+        },
+        "breadcumbTitle": {
+          "fr": "Matériaux"
+        },
+        "description": {
+          "fr": "La réglementation environnementale impose de limiter le besoin bioclimatique, la consommation d'énergie primaire, l'impact carbone des matériaux et des énergies, et l'inconfort d'été. Les fournisseurs référencés sur Tomoie documentent leurs produits pour vous aider à faire les bons choix."
+        },
+        "image": "/src/app/media/images/pexels/eco-house.jpg",
+        "direction": "right",
+        "cta": {
+          "label": {
+            "fr": "Lire notre guide RE2020"
+          },
+          "url": "/blog/construire-neuf-re2020"
+        },
+        "sectionKey": "materiaux"
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "message": {
+          "fr": "Un projet de construction ? Trouvez les constructeurs de votre région."
+        },
+        "button": {
+          "label": {
+            "fr": "Voir les constructeurs"
+          },
+          "url": "/annuaire?type=builder"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "how-it-works",
+    "title": {
+      "fr": "Comment ça marche"
+    },
+    "url": "/comment-ca-marche",
+    "description": {
+      "fr": "Le parcours Tomoie pour les propriétaires : créer son projet, décrire le bien, obtenir son analyse, comparer les scénarios, préparer le financement, choisir et suivre."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Comment ça marche ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Parcours"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-steps",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Votre parcours de propriétaire"
+        },
+        "breadcumbTitle": {
+          "fr": "Propriétaires"
+        },
+        "layout": "grid",
+        "items": [
+          {
+            "title": {
+              "fr": "Créer son projet"
+            },
+            "description": {
+              "fr": "Adresse ou terrain, rénovation ou construction."
+            }
+          },
+          {
+            "title": {
+              "fr": "Décrire le bien"
+            },
+            "description": {
+              "fr": "Surface, année, plans et photos, équipements et confort."
+            }
+          },
+          {
+            "title": {
+              "fr": "Obtenir son analyse"
+            },
+            "description": {
+              "fr": "Carte de vulnérabilité et premiers points de vigilance."
+            }
+          },
+          {
+            "title": {
+              "fr": "Comparer les scénarios"
+            },
+            "description": {
+              "fr": "Matériaux, lots de travaux, coûts et performances estimées."
+            }
+          },
+          {
+            "title": {
+              "fr": "Préparer le financement"
+            },
+            "description": {
+              "fr": "Dossier de synthèse, devis, aides à vérifier et prêt bancaire."
+            }
+          },
+          {
+            "title": {
+              "fr": "Choisir & suivre"
+            },
+            "description": {
+              "fr": "Mise en relation, validation du devis et suivi des étapes du chantier."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Vous gardez une vision claire : où en est le projet, quelles décisions restent à prendre et quels documents sont disponibles."
+        },
+        "cta": {
+          "label": {
+            "fr": "Commencer par la simulation"
+          },
+          "url": "/simulateurs/vulnerabilite-energetique"
+        }
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Ce que Tomoie résout"
+        },
+        "breadcumbTitle": {
+          "fr": "Le problème"
+        },
+        "columns": 4,
+        "items": [
+          {
+            "icon": "fa fa-stethoscope",
+            "color": "blue",
+            "title": {
+              "fr": "Diagnostic"
+            },
+            "description": {
+              "fr": "Les besoins énergétiques et les contraintes du bâtiment sont parfois difficiles à comprendre."
+            }
+          },
+          {
+            "icon": "fa fa-cogs",
+            "color": "cyan",
+            "title": {
+              "fr": "Choix techniques"
+            },
+            "description": {
+              "fr": "Matériaux, isolation, ventilation et équipements doivent être cohérents avec le bâti et le climat."
+            }
+          },
+          {
+            "icon": "fa fa-eur",
+            "color": "sun",
+            "title": {
+              "fr": "Budget & financement"
+            },
+            "description": {
+              "fr": "Les coûts sont variables et le dossier de financement demande des éléments structurés."
+            }
+          },
+          {
+            "icon": "fa fa-users",
+            "color": "orange",
+            "title": {
+              "fr": "Mise en œuvre"
+            },
+            "description": {
+              "fr": "Trouver des entreprises fiables, coordonner les intervenants et suivre le chantier est exigeant."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Tomoie rassemble ces étapes dans un même parcours, de la première simulation au suivi des travaux."
+        }
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Un dossier prêt pour votre banque et vos aides"
+        },
+        "breadcumbTitle": {
+          "fr": "Financement"
+        },
+        "description": {
+          "fr": "Simulation, scénarios comparés, devis et hypothèses retenues sont réunis dans un dossier de synthèse structuré : de quoi faciliter vos échanges avec votre conseiller France Rénov', votre banque et les professionnels."
+        },
+        "image": "/src/app/media/images/pexels/loan-documents.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Lire le guide du financement"
+          },
+          "url": "/blog/financer-sa-renovation-aides"
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "directory",
+    "title": {
+      "fr": "Annuaire des professionnels"
+    },
+    "url": "/annuaire",
+    "description": {
+      "fr": "Annuaire des constructeurs, entreprises de rénovation, artisans du bâtiment, bureaux d'études et fournisseurs de matériaux par région."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Annuaire des professionnels du bâtiment"
+        },
+        "breadcumbTitle": {
+          "fr": "Annuaire"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-pro-directory",
+        "type": "directory",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Trouvez les bons professionnels, région par région"
+        },
+        "breadcumbTitle": {
+          "fr": "Recherche"
+        },
+        "description": {
+          "fr": "Constructeurs, entreprises de rénovation, artisans, bureaux d'études et fournisseurs de matériaux : filtrez par région, spécialité et qualification déclarée."
+        },
+        "labels": {
+          "demoBanner": {
+            "fr": "Annuaire de démonstration : les entreprises présentées sont fictives, en attendant le référencement des premiers partenaires."
+          },
+          "regions": {
+            "fr": "Filtrer par région"
+          },
+          "allRegions": {
+            "fr": "Toute la France"
+          },
+          "searchPlaceholder": {
+            "fr": "Nom, ville, spécialité..."
+          },
+          "type": {
+            "fr": "Type de professionnel"
+          },
+          "allTypes": {
+            "fr": "Tous les types"
+          },
+          "trade": {
+            "fr": "Spécialité"
+          },
+          "allTrades": {
+            "fr": "Toutes les spécialités"
+          },
+          "sort": {
+            "fr": "Trier par"
+          },
+          "sortRating": {
+            "fr": "Meilleure note"
+          },
+          "sortReviews": {
+            "fr": "Nombre d'avis"
+          },
+          "sortExperience": {
+            "fr": "Ancienneté"
+          },
+          "rgeOnly": {
+            "fr": "Qualification RGE déclarée uniquement"
+          },
+          "resultsSingular": {
+            "fr": "professionnel"
+          },
+          "resultsPlural": {
+            "fr": "professionnels"
+          },
+          "noResults": {
+            "fr": "Aucun professionnel ne correspond à ces critères pour le moment."
+          },
+          "resetFilters": {
+            "fr": "Réinitialiser les filtres"
+          },
+          "demoTag": {
+            "fr": "Fiche démo"
+          },
+          "rgeTag": {
+            "fr": "RGE déclaré"
+          },
+          "reviews": {
+            "fr": "avis"
+          },
+          "yearsActive": {
+            "fr": "ans d'activité"
+          },
+          "radius": {
+            "fr": "rayon d'intervention"
+          },
+          "askQuote": {
+            "fr": "Demander un devis"
+          },
+          "askPrice": {
+            "fr": "Demander un prix"
+          },
+          "joinText": {
+            "fr": "Vous êtes artisan, constructeur, bureau d'études ou fournisseur ?"
+          },
+          "joinButton": {
+            "fr": "Rejoindre l'annuaire Tomoie"
+          }
+        },
+        "quoteUrl": "/contact",
+        "joinUrl": "/devenir-partenaire"
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Comment les professionnels seront référencés"
+        },
+        "breadcumbTitle": {
+          "fr": "Référencement"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-id-card-o",
+            "color": "blue",
+            "title": {
+              "fr": "Contrôles administratifs"
+            },
+            "description": {
+              "fr": "Existence légale, assurances obligatoires (dont décennale) et attestations à jour."
+            }
+          },
+          {
+            "icon": "fa fa-certificate",
+            "color": "teal",
+            "title": {
+              "fr": "Qualifications"
+            },
+            "description": {
+              "fr": "Vérification des qualifications déclarées (RGE notamment) et de leur domaine."
+            }
+          },
+          {
+            "icon": "fa fa-comments-o",
+            "color": "orange",
+            "title": {
+              "fr": "Retours clients"
+            },
+            "description": {
+              "fr": "Avis vérifiés après chantier, suivi des litiges et taux de réponse."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Le référencement ne vaut pas garantie absolue : critères et contrôles seront publiés dans une politique de transparence."
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "professionals",
+    "title": {
+      "fr": "Constructeurs & artisans"
+    },
+    "url": "/professionnels",
+    "description": {
+      "fr": "Espace professionnel Tomoie pour les constructeurs, artisans et entreprises de rénovation : demandes qualifiées, chiffrage, fournisseurs et pilotage de chantier."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Constructeurs, artisans & entreprises de rénovation"
+        },
+        "breadcumbTitle": {
+          "fr": "Professionnels"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-mosaic",
+            "type": "grid",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "items": [
+              {
+                "image": "/src/app/media/images/pexels/craftsman.jpg",
+                "label": {
+                  "fr": "Votre parcours"
+                },
+                "targetSectionKey": "parcours",
+                "size": "large"
+              },
+              {
+                "image": "/src/app/media/images/pexels/project-planning.jpg",
+                "label": {
+                  "fr": "Nos offres"
+                },
+                "targetSectionKey": "offres"
+              },
+              {
+                "image": "/src/app/media/images/pexels/team-meeting.jpg",
+                "label": {
+                  "fr": "Nexus Daimyo"
+                },
+                "url": "/aienova-nexus-daimyo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-steps",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Votre parcours professionnel"
+        },
+        "breadcumbTitle": {
+          "fr": "Parcours"
+        },
+        "layout": "grid",
+        "items": [
+          {
+            "title": {
+              "fr": "Créer son espace pro"
+            },
+            "description": {
+              "fr": "Profil entreprise, zones d'intervention, spécialités et références."
+            }
+          },
+          {
+            "title": {
+              "fr": "Définir ses critères"
+            },
+            "description": {
+              "fr": "Types de chantiers, taille, lots techniques et rayon géographique."
+            }
+          },
+          {
+            "title": {
+              "fr": "Recevoir des projets"
+            },
+            "description": {
+              "fr": "Demandes qualifiées avec données utiles et niveau d'avancement."
+            }
+          },
+          {
+            "title": {
+              "fr": "Étudier & chiffrer"
+            },
+            "description": {
+              "fr": "Consulter les simulations, demander les pièces et proposer un devis."
+            }
+          },
+          {
+            "title": {
+              "fr": "Mobiliser les fournisseurs"
+            },
+            "description": {
+              "fr": "Identifier matériaux, disponibilités et partenaires régionaux."
+            }
+          },
+          {
+            "title": {
+              "fr": "Piloter le chantier"
+            },
+            "description": {
+              "fr": "Planning, échanges, jalons, photos, documents et suivi à distance."
+            }
+          }
+        ],
+        "sectionKey": "parcours"
+      },
+      {
+        "fragment": "tomoie-grid-packs",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Des offres adaptées à la taille de votre entreprise"
+        },
+        "breadcumbTitle": {
+          "fr": "Offres"
+        },
+        "description": {
+          "fr": "Tarifs de lancement indicatifs, en cours de validation avec nos premiers partenaires."
+        },
+        "packs": [
+          {
+            "tier": "discovery",
+            "name": {
+              "fr": "Découverte"
+            },
+            "tagline": {
+              "fr": "Pour tester Tomoie"
+            },
+            "promo": {
+              "fr": "Gratuit"
+            },
+            "freePrice": {
+              "fr": "0 €"
+            },
+            "features": [
+              {
+                "fr": "Fiche dans l'annuaire"
+              },
+              {
+                "fr": "3 demandes de projets par mois"
+              },
+              {
+                "fr": "Accès aux simulations des clients"
+              }
+            ]
+          },
+          {
+            "tier": "basic",
+            "name": {
+              "fr": "Artisan"
+            },
+            "tagline": {
+              "fr": "Indépendants et TPE"
+            },
+            "promo": {
+              "fr": "3 mois offerts au lancement"
+            },
+            "price": {
+              "committed": {
+                "fr": "39 € HT/mois"
+              },
+              "flexible": {
+                "fr": "49 € HT/mois"
+              }
+            },
+            "features": [
+              {
+                "fr": "Demandes de projets illimitées"
+              },
+              {
+                "fr": "Devis et suivi de chantier"
+              },
+              {
+                "fr": "Catalogue fournisseurs régional"
+              },
+              {
+                "fr": "1 utilisateur"
+              }
+            ]
+          },
+          {
+            "tier": "standard",
+            "name": {
+              "fr": "Entreprise"
+            },
+            "tagline": {
+              "fr": "PME de la rénovation et de la construction"
+            },
+            "promo": {
+              "fr": "Le plus complet"
+            },
+            "price": {
+              "committed": {
+                "fr": "119 € HT/mois"
+              },
+              "flexible": {
+                "fr": "149 € HT/mois"
+              }
+            },
+            "features": [
+              {
+                "fr": "Tout le pack Artisan"
+              },
+              {
+                "fr": "Jusqu'à 10 utilisateurs"
+              },
+              {
+                "fr": "Multi-chantiers et planning"
+              },
+              {
+                "fr": "Mise en avant régionale transparente"
+              }
+            ]
+          },
+          {
+            "tier": "premium",
+            "name": {
+              "fr": "Aienova Nexus Daimyo"
+            },
+            "tagline": {
+              "fr": "Grandes structures et réseaux"
+            },
+            "promo": {
+              "fr": "Premium"
+            },
+            "price": {
+              "committed": {
+                "fr": "Sur devis"
+              }
+            },
+            "features": [
+              {
+                "fr": "Gestion multi-utilisateurs et multi-agences"
+              },
+              {
+                "fr": "Portefeuille de projets"
+              },
+              {
+                "fr": "Coordination élargie"
+              },
+              {
+                "fr": "Accompagnement dédié"
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": {
+            "fr": "Devenir partenaire"
+          },
+          "url": "/devenir-partenaire"
+        },
+        "sectionKey": "offres"
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Des demandes mieux documentées"
+        },
+        "breadcumbTitle": {
+          "fr": "Demandes qualifiées"
+        },
+        "description": {
+          "fr": "Chaque demande transmise contient les données utiles au chiffrage : caractéristiques du bien, carte de vulnérabilité, scénarios simulés, budget visé et niveau d'avancement. Moins de déplacements inutiles, des devis plus justes."
+        },
+        "image": "/src/app/media/images/pexels/architect-plans.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Rejoindre le réseau"
+          },
+          "url": "/devenir-partenaire"
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "message": {
+          "fr": "Développez votre activité avec des projets qualifiés près de chez vous."
+        },
+        "button": {
+          "label": {
+            "fr": "Devenir partenaire"
+          },
+          "url": "/devenir-partenaire"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "suppliers",
+    "title": {
+      "fr": "Fournisseurs de matériaux"
+    },
+    "url": "/fournisseurs",
+    "description": {
+      "fr": "Fournisseurs de matériaux : référencez votre entreprise, structurez votre catalogue et soyez recommandé selon le climat, le bâti et les scénarios de travaux."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Fournisseurs de matériaux"
+        },
+        "breadcumbTitle": {
+          "fr": "Fournisseurs"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-steps",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Votre parcours fournisseur"
+        },
+        "breadcumbTitle": {
+          "fr": "Parcours"
+        },
+        "layout": "grid",
+        "items": [
+          {
+            "title": {
+              "fr": "Référencer l'entreprise"
+            },
+            "description": {
+              "fr": "Coordonnées, zones desservies, catégories et contacts."
+            }
+          },
+          {
+            "title": {
+              "fr": "Structurer le catalogue"
+            },
+            "description": {
+              "fr": "Fiches techniques, usages, performances, certifications et conditionnements."
+            }
+          },
+          {
+            "title": {
+              "fr": "Associer les régions"
+            },
+            "description": {
+              "fr": "Disponibilités, dépôts, délais et contraintes logistiques."
+            }
+          },
+          {
+            "title": {
+              "fr": "Être recommandé"
+            },
+            "description": {
+              "fr": "Produits proposés selon climat, bâti et scénario de travaux."
+            }
+          },
+          {
+            "title": {
+              "fr": "Recevoir des demandes"
+            },
+            "description": {
+              "fr": "Demandes de prix et informations transmises par les professionnels."
+            }
+          },
+          {
+            "title": {
+              "fr": "Suivre la relation"
+            },
+            "description": {
+              "fr": "Mises à jour du catalogue, commandes ou demandes et retours terrain."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Objectif : construire progressivement un catalogue régional utile aux professionnels, plutôt qu'un simple annuaire de produits."
+        }
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Des produits visibles au bon moment"
+        },
+        "breadcumbTitle": {
+          "fr": "Visibilité"
+        },
+        "description": {
+          "fr": "Quand un propriétaire simule une isolation en fibre de bois en zone H2c ou qu'un artisan prépare un chantier de pompe à chaleur en Alsace, Tomoie met en avant les produits documentés disponibles dans la région. Une vitrine technique et territoriale, sous des règles de mise en avant transparentes."
+        },
+        "image": "/src/app/media/images/pexels/lumber-yard.jpg",
+        "direction": "right",
+        "cta": {
+          "label": {
+            "fr": "Référencer mon catalogue"
+          },
+          "url": "/devenir-partenaire"
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "message": {
+          "fr": "Rendez vos matériaux visibles auprès des professionnels de votre région."
+        },
+        "button": {
+          "label": {
+            "fr": "Devenir fournisseur partenaire"
+          },
+          "url": "/devenir-partenaire"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "daimyo",
+    "title": {
+      "fr": "Aienova Nexus Daimyo"
+    },
+    "url": "/aienova-nexus-daimyo",
+    "description": {
+      "fr": "Aienova Nexus Daimyo, le cockpit premium des professionnels du bâtiment : gestion multi-utilisateurs, portefeuille de projets et coordination élargie, intégré à Tomoie."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Aienova Nexus Daimyo : le cockpit premium des professionnels"
+        },
+        "breadcumbTitle": {
+          "fr": "Daimyo"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Tomoie et Daimyo, une continuité"
+        },
+        "breadcumbTitle": {
+          "fr": "Positionnement"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-home",
+            "color": "teal",
+            "title": {
+              "fr": "Tomoie"
+            },
+            "description": {
+              "fr": "Le parcours sectoriel : simulation, carte de vulnérabilité, projets clients, réseau d'entreprises et catalogue matériaux."
+            }
+          },
+          {
+            "icon": "fa fa-building",
+            "color": "orange",
+            "title": {
+              "fr": "Nexus Daimyo"
+            },
+            "description": {
+              "fr": "La version premium de Nexus pour les structures de plus grande taille : espace de travail professionnel et outils de gestion adaptés à une organisation élargie."
+            }
+          },
+          {
+            "icon": "fa fa-link",
+            "color": "blue",
+            "title": {
+              "fr": "L'ensemble"
+            },
+            "description": {
+              "fr": "Une continuité entre acquisition des projets, traitement opérationnel, collaboration et suivi."
+            }
+          }
+        ],
+        "description": {
+          "fr": "Tomoie porte l'expérience métier dédiée à l'habitat ; Daimyo apporte l'environnement numérique professionnel pour les organisations qui gèrent une activité plus structurée."
+        },
+        "note": {
+          "fr": "Daimyo est la couche professionnelle premium de Tomoie — pas une seconde plateforme concurrente."
+        }
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Pensé pour les structures qui grandissent"
+        },
+        "breadcumbTitle": {
+          "fr": "Fonctionnalités"
+        },
+        "description": {
+          "fr": "Plusieurs agences, plusieurs équipes, des dizaines de chantiers en parallèle : Daimyo centralise le portefeuille de projets, les droits des utilisateurs et la coordination avec les sous-traitants et fournisseurs. Les fonctions exactes sont en cours de cadrage avec nos premiers partenaires."
+        },
+        "image": "/src/app/media/images/pexels/team-meeting.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Échanger avec l'équipe"
+          },
+          "url": "/contact"
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "message": {
+          "fr": "Votre structure gère un volume important de chantiers ?"
+        },
+        "button": {
+          "label": {
+            "fr": "Demander une présentation"
+          },
+          "url": "/contact"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "about",
+    "title": {
+      "fr": "À propos"
+    },
+    "url": "/a-propos",
+    "description": {
+      "fr": "Tomoie rend la rénovation et la construction plus lisibles : vision, modèle de plateforme, principes de confiance et feuille de route."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Rendre la rénovation et la construction plus lisibles"
+        },
+        "breadcumbTitle": {
+          "fr": "À propos"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-text-image-regular",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Notre vision"
+        },
+        "breadcumbTitle": {
+          "fr": "Vision"
+        },
+        "description": {
+          "fr": "Comment rénover ou construire un habitat performant sans multiplier les démarches, les approximations et les intermédiaires ? Tomoie transforme un projet immobilier en parcours de décision clair, chiffré et accompagné : de la donnée territoriale au chantier, une même plateforme pour mieux décider, mieux connecter et mieux suivre."
+        },
+        "image": "/src/app/media/images/pexels/france-landscape.jpg",
+        "direction": "left",
+        "cta": {
+          "label": {
+            "fr": "Découvrir le parcours"
+          },
+          "url": "/comment-ca-marche"
+        }
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Un écosystème à trois faces"
+        },
+        "breadcumbTitle": {
+          "fr": "Modèle"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-user",
+            "color": "blue",
+            "title": {
+              "fr": "Clients particuliers"
+            },
+            "description": {
+              "fr": "Un point d'entrée pour comprendre le besoin, construire un scénario et trouver les bons interlocuteurs."
+            }
+          },
+          {
+            "icon": "fa fa-wrench",
+            "color": "orange",
+            "title": {
+              "fr": "Professionnels"
+            },
+            "description": {
+              "fr": "Des opportunités de projets mieux documentées, un espace de collaboration et des outils adaptés à la taille de l'entreprise."
+            }
+          },
+          {
+            "icon": "fa fa-cubes",
+            "color": "teal",
+            "title": {
+              "fr": "Fournisseurs"
+            },
+            "description": {
+              "fr": "Une vitrine technique et territoriale pour rendre les bons produits visibles au bon moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Les fondations que nous sécurisons"
+        },
+        "breadcumbTitle": {
+          "fr": "Principes"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-database",
+            "color": "blue",
+            "title": {
+              "fr": "Données fiables"
+            },
+            "description": {
+              "fr": "Sources, fraîcheur, granularité territoriale, traçabilité et droit de réutilisation."
+            }
+          },
+          {
+            "icon": "fa fa-balance-scale",
+            "color": "orange",
+            "title": {
+              "fr": "Responsabilité"
+            },
+            "description": {
+              "fr": "Transparence sur les hypothèses, limites des simulations et validation par des experts."
+            }
+          },
+          {
+            "icon": "fa fa-lock",
+            "color": "teal",
+            "title": {
+              "fr": "Confiance & RGPD"
+            },
+            "description": {
+              "fr": "Consentement, minimisation, sécurité, gestion des accès et protection des données des biens."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Les estimations affichent toujours une fourchette, une date, un périmètre et les hypothèses retenues."
+        }
+      },
+      {
+        "fragment": "tomoie-steps",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Déploiement progressif : prouver la valeur avant d'élargir"
+        },
+        "breadcumbTitle": {
+          "fr": "Feuille de route"
+        },
+        "layout": "timeline",
+        "items": [
+          {
+            "title": {
+              "fr": "Cadrer & prototyper"
+            },
+            "description": {
+              "fr": "Parcours propriétaires, première simulation, modèle de carte de vulnérabilité et premiers partenaires."
+            },
+            "kicker": {
+              "fr": "Phase 1"
+            }
+          },
+          {
+            "title": {
+              "fr": "Pilote France"
+            },
+            "description": {
+              "fr": "Tester sur des territoires ciblés ; intégrer un premier réseau de constructeurs et fournisseurs."
+            },
+            "kicker": {
+              "fr": "Phase 2"
+            }
+          },
+          {
+            "title": {
+              "fr": "Industrialiser"
+            },
+            "description": {
+              "fr": "Renforcer le moteur de simulation, les outils de suivi et l'intégration avec Nexus Daimyo."
+            },
+            "kicker": {
+              "fr": "Phase 3"
+            }
+          },
+          {
+            "title": {
+              "fr": "Étendre en Europe"
+            },
+            "description": {
+              "fr": "Adapter les données, référentiels, règles d'aides et contenus à chaque marché."
+            },
+            "kicker": {
+              "fr": "Phase 4"
+            }
+          }
+        ],
+        "note": {
+          "fr": "France en priorité, puis extension européenne une fois les données, partenaires et processus validés."
+        }
+      },
+      {
+        "fragment": "tomoie-card-grid",
+        "type": "grid",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Mesurer la qualité du parcours, pas seulement le trafic"
+        },
+        "breadcumbTitle": {
+          "fr": "Pilotage"
+        },
+        "columns": 3,
+        "items": [
+          {
+            "icon": "fa fa-line-chart",
+            "title": {
+              "fr": "Acquisition"
+            },
+            "description": {
+              "fr": "Visites qualifiées, coût par lead, taux de démarrage de simulation."
+            }
+          },
+          {
+            "icon": "fa fa-folder-open-o",
+            "title": {
+              "fr": "Projet"
+            },
+            "description": {
+              "fr": "Taux de complétion, dossiers finalisés, scénarios consultés."
+            }
+          },
+          {
+            "icon": "fa fa-handshake-o",
+            "title": {
+              "fr": "Mise en relation"
+            },
+            "description": {
+              "fr": "Demandes transmises, délai de réponse, devis reçus."
+            }
+          },
+          {
+            "icon": "fa fa-star-o",
+            "title": {
+              "fr": "Qualité"
+            },
+            "description": {
+              "fr": "Satisfaction, litiges, taux de vérification des professionnels."
+            }
+          },
+          {
+            "icon": "fa fa-calendar-check-o",
+            "title": {
+              "fr": "Chantier"
+            },
+            "description": {
+              "fr": "Jalons tenus, avancement déclaré, documents et photos déposés."
+            }
+          },
+          {
+            "icon": "fa fa-sitemap",
+            "title": {
+              "fr": "Écosystème"
+            },
+            "description": {
+              "fr": "Fournisseurs actifs, fiches à jour, taux de consultation catalogue."
+            }
+          }
+        ],
+        "note": {
+          "fr": "Revue hebdomadaire des signaux et boucle mensuelle : mesurer → analyser → tester → ajuster."
+        }
+      },
+      {
+        "fragment": "tomoie-text-button",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Construisons Tomoie ensemble"
+        },
+        "breadcumbTitle": {
+          "fr": "Rejoindre"
+        },
+        "description": {
+          "fr": "Professionnel, fournisseur, collectivité ou partenaire financier : parlons de votre territoire."
+        },
+        "button": {
+          "label": {
+            "fr": "Nous contacter"
+          },
+          "url": "/contact"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "blog",
+    "title": {
+      "fr": "Blog & conseils"
+    },
+    "url": "/blog",
+    "description": {
+      "fr": "Guides et actualités de la rénovation énergétique et de la construction : DPE, isolation, pompe à chaleur, matériaux, aides et RE2020."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Blog & conseils"
+        },
+        "breadcumbTitle": {
+          "fr": "Blog"
+        },
+        "children": []
+      },
+      {
+        "fragment": "tomoie-blog-list",
+        "type": "blog",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Comprendre pour mieux décider"
+        },
+        "breadcumbTitle": {
+          "fr": "Articles"
+        },
+        "description": {
+          "fr": "Des guides simples et sourcés : lecture du diagnostic, choix des matériaux, coût des travaux, financement et réglementation."
+        },
+        "showFilters": true,
+        "allLabel": {
+          "fr": "Tous les articles"
+        },
+        "readMoreLabel": {
+          "fr": "Lire l'article"
+        },
+        "minutesLabel": {
+          "fr": "min de lecture"
+        }
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-dpe-comprendre-etiquettes",
+    "title": {
+      "fr": "DPE : comprendre les étiquettes A à G et ce qu'elles changent pour votre logement"
+    },
+    "url": "/blog/dpe-comprendre-etiquettes",
+    "description": {
+      "fr": "Double seuil énergie/climat, calendrier d'interdiction de location, valeur du bien : ce qu'il faut savoir avant d'engager des travaux."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "DPE : comprendre les étiquettes A à G et ce qu'elles changent pour votre logement"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/dpe-comprendre-etiquettes/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-isolation-combles-geste-rentable",
+    "title": {
+      "fr": "Isolation des combles : pourquoi c'est souvent le premier geste à faire"
+    },
+    "url": "/blog/isolation-combles-geste-rentable",
+    "description": {
+      "fr": "La toiture concentre une part importante des pertes de chaleur. Matériaux, épaisseurs, coûts indicatifs : le point complet."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Isolation des combles : pourquoi c'est souvent le premier geste à faire"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/isolation-combles-geste-rentable/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-pompe-a-chaleur-air-eau-pour-qui",
+    "title": {
+      "fr": "Pompe à chaleur air/eau : pour quelles maisons est-ce vraiment pertinent ?"
+    },
+    "url": "/blog/pompe-a-chaleur-air-eau-pour-qui",
+    "description": {
+      "fr": "Émetteurs, isolation, climat, dimensionnement : les conditions pour qu'une PAC tienne ses promesses."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Pompe à chaleur air/eau : pour quelles maisons est-ce vraiment pertinent ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/pompe-a-chaleur-air-eau-pour-qui/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-renovation-ampleur-ou-par-etapes",
+    "title": {
+      "fr": "Rénovation d'ampleur ou par étapes : comment choisir ?"
+    },
+    "url": "/blog/renovation-ampleur-ou-par-etapes",
+    "description": {
+      "fr": "Tout faire en une fois ou étaler les travaux ? Les critères pour décider, et les pièges à éviter."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Rénovation d'ampleur ou par étapes : comment choisir ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/renovation-ampleur-ou-par-etapes/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-choisir-materiaux-isolants",
+    "title": {
+      "fr": "Choisir ses isolants : minéraux, synthétiques ou biosourcés ?"
+    },
+    "url": "/blog/choisir-materiaux-isolants",
+    "description": {
+      "fr": "Performance d'hiver, confort d'été, humidité, bilan carbone et budget : un comparatif pour faire le bon choix."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Choisir ses isolants : minéraux, synthétiques ou biosourcés ?"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/choisir-materiaux-isolants/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-financer-sa-renovation-aides",
+    "title": {
+      "fr": "Financer sa rénovation énergétique : les dispositifs à connaître"
+    },
+    "url": "/blog/financer-sa-renovation-aides",
+    "description": {
+      "fr": "MaPrimeRénov', CEE, éco-PTZ, TVA réduite, aides locales : panorama des pistes de financement à vérifier pour votre projet."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Financer sa rénovation énergétique : les dispositifs à connaître"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/financer-sa-renovation-aides/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "blog-construire-neuf-re2020",
+    "title": {
+      "fr": "Construire neuf : ce que la RE2020 change pour votre maison"
+    },
+    "url": "/blog/construire-neuf-re2020",
+    "description": {
+      "fr": "Besoin bioclimatique, consommation, carbone et confort d'été : les exigences de la réglementation environnementale."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Construire neuf : ce que la RE2020 change pour votre maison"
+        },
+        "breadcumbTitle": {
+          "fr": "Article"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/blog/construire-neuf-re2020/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "partner",
+    "title": {
+      "fr": "Devenir partenaire"
+    },
+    "url": "/devenir-partenaire",
+    "description": {
+      "fr": "Artisans, constructeurs, bureaux d'études et fournisseurs : rejoignez le réseau Tomoie."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Devenir partenaire Tomoie"
+        },
+        "breadcumbTitle": {
+          "fr": "Partenariat"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-partnership-form",
+            "type": "form",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "title": {
+              "fr": "Présentez votre entreprise"
+            },
+            "description": {
+              "fr": "Artisan, entreprise de rénovation, constructeur, bureau d'études ou fournisseur : présentez votre activité et réservez un échange avec notre équipe."
+            },
+            "labels": {
+              "lastName": {
+                "fr": "Nom"
+              },
+              "firstName": {
+                "fr": "Prénom"
+              },
+              "email": {
+                "fr": "Email"
+              },
+              "phone": {
+                "fr": "Téléphone"
+              },
+              "companyName": {
+                "fr": "Raison sociale"
+              },
+              "registrationNumber": {
+                "fr": "SIRET"
+              },
+              "country": {
+                "fr": "Pays"
+              },
+              "postalAddress": {
+                "fr": "Adresse postale"
+              },
+              "companySize": {
+                "fr": "Taille de l'entreprise"
+              },
+              "sector": {
+                "fr": "Activité principale"
+              },
+              "presentation": {
+                "fr": "Présentez votre entreprise (spécialités, zones d'intervention, qualifications, références)"
+              },
+              "presentationHint": {
+                "fr": "200 caractères minimum"
+              },
+              "videoTool": {
+                "fr": "Outil de visioconférence"
+              },
+              "submit": {
+                "fr": "Envoyer ma candidature"
+              },
+              "submitting": {
+                "fr": "Envoi en cours..."
+              },
+              "errorMessage": {
+                "fr": "Une erreur est survenue, veuillez réessayer."
+              },
+              "validationError": {
+                "fr": "Merci de sélectionner un créneau et de rédiger une présentation d'au moins 200 caractères."
+              },
+              "confirmationTitle": {
+                "fr": "Candidature envoyée !"
+              },
+              "confirmationMessage": {
+                "fr": "Merci ! Notre équipe partenariats vous contactera pour confirmer le rendez-vous."
+              },
+              "confirmationClose": {
+                "fr": "Fermer"
+              }
+            },
+            "companySizeOptions": [
+              {
+                "key": "individual",
+                "label": {
+                  "fr": "Entrepreneur individuel"
+                }
+              },
+              {
+                "key": "small",
+                "label": {
+                  "fr": "2 à 10 salariés"
+                }
+              },
+              {
+                "key": "medium",
+                "label": {
+                  "fr": "11 à 50 salariés"
+                }
+              },
+              {
+                "key": "large",
+                "label": {
+                  "fr": "Plus de 50 salariés"
+                }
+              }
+            ],
+            "sectorOptions": [
+              {
+                "key": "artisan",
+                "label": {
+                  "fr": "Artisan du bâtiment"
+                }
+              },
+              {
+                "key": "renovation-company",
+                "label": {
+                  "fr": "Entreprise de rénovation"
+                }
+              },
+              {
+                "key": "builder",
+                "label": {
+                  "fr": "Constructeur de maisons"
+                }
+              },
+              {
+                "key": "design-office",
+                "label": {
+                  "fr": "Bureau d'études / auditeur"
+                }
+              },
+              {
+                "key": "supplier",
+                "label": {
+                  "fr": "Fournisseur de matériaux"
+                }
+              },
+              {
+                "key": "other",
+                "label": {
+                  "fr": "Autre"
+                }
+              }
+            ],
+            "videoTools": [
+              {
+                "key": "teams",
+                "icon": "fa-brands fa-microsoft",
+                "label": {
+                  "fr": "Microsoft Teams"
+                }
+              },
+              {
+                "key": "meet",
+                "icon": "fa-brands fa-google",
+                "label": {
+                  "fr": "Google Meet"
+                }
+              },
+              {
+                "key": "phone",
+                "icon": "fa fa-phone",
+                "label": {
+                  "fr": "Téléphone"
+                }
+              }
+            ],
+            "children": [
+              {
+                "fragment": "tomoie-calendar-booking",
+                "type": "calendar",
+                "backGroundColor": null,
+                "backGroundImage": null,
+                "title": {
+                  "fr": "Choisissez une date et une heure"
+                },
+                "selectDayHint": {
+                  "fr": "Sélectionnez d'abord un jour dans le calendrier."
+                },
+                "disabledHint": {
+                  "fr": "Choisissez un créneau pour votre échange de présentation."
+                },
+                "selectedLabel": {
+                  "fr": "Rendez-vous sélectionné :"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "contact",
+    "title": {
+      "fr": "Contact"
+    },
+    "url": "/contact",
+    "description": {
+      "fr": "Contactez l'équipe Tomoie pour votre projet de rénovation ou de construction, une demande de devis ou un partenariat."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Contactez l'équipe Tomoie"
+        },
+        "breadcumbTitle": {
+          "fr": "Contact"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-contact-form-complete",
+            "type": "form",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "title": {
+              "fr": "Un projet, une question ?"
+            },
+            "description": {
+              "fr": "Décrivez votre projet : nous vous orientons vers les bons outils ou les bons professionnels. Cochez la case pour planifier un échange en visioconférence."
+            },
+            "labels": {
+              "lastName": {
+                "fr": "Nom"
+              },
+              "firstName": {
+                "fr": "Prénom"
+              },
+              "email": {
+                "fr": "Email"
+              },
+              "phone": {
+                "fr": "Téléphone"
+              },
+              "sector": {
+                "fr": "Vous êtes"
+              },
+              "subject": {
+                "fr": "Objet"
+              },
+              "videoCall": {
+                "fr": "Souhaitez-vous échanger en visioconférence ?"
+              },
+              "message": {
+                "fr": "Votre message"
+              },
+              "videoTool": {
+                "fr": "Outil de visioconférence"
+              },
+              "submit": {
+                "fr": "Envoyer"
+              },
+              "submitting": {
+                "fr": "Envoi en cours..."
+              },
+              "errorMessage": {
+                "fr": "Une erreur est survenue, veuillez réessayer."
+              },
+              "confirmationTitle": {
+                "fr": "Message envoyé !"
+              },
+              "confirmationMessage": {
+                "fr": "Merci, votre message a bien été reçu. Nous vous répondrons rapidement."
+              },
+              "confirmationClose": {
+                "fr": "Fermer"
+              }
+            },
+            "sectorOptions": [
+              {
+                "key": "owner",
+                "label": {
+                  "fr": "Propriétaire / futur propriétaire"
+                }
+              },
+              {
+                "key": "landlord",
+                "label": {
+                  "fr": "Propriétaire bailleur"
+                }
+              },
+              {
+                "key": "professional",
+                "label": {
+                  "fr": "Professionnel du bâtiment"
+                }
+              },
+              {
+                "key": "supplier",
+                "label": {
+                  "fr": "Fournisseur"
+                }
+              },
+              {
+                "key": "public",
+                "label": {
+                  "fr": "Collectivité / organisme"
+                }
+              },
+              {
+                "key": "other",
+                "label": {
+                  "fr": "Autre"
+                }
+              }
+            ],
+            "subjectOptions": [
+              {
+                "key": "renovation",
+                "label": {
+                  "fr": "Projet de rénovation"
+                }
+              },
+              {
+                "key": "new-build",
+                "label": {
+                  "fr": "Projet de construction"
+                }
+              },
+              {
+                "key": "quote",
+                "label": {
+                  "fr": "Demande de devis à un professionnel"
+                }
+              },
+              {
+                "key": "simulator",
+                "label": {
+                  "fr": "Question sur un simulateur"
+                }
+              },
+              {
+                "key": "partnership",
+                "label": {
+                  "fr": "Partenariat"
+                }
+              },
+              {
+                "key": "daimyo",
+                "label": {
+                  "fr": "Aienova Nexus Daimyo"
+                }
+              },
+              {
+                "key": "other",
+                "label": {
+                  "fr": "Autre"
+                }
+              }
+            ],
+            "videoTools": [
+              {
+                "key": "teams",
+                "icon": "fa-brands fa-microsoft",
+                "label": {
+                  "fr": "Microsoft Teams"
+                }
+              },
+              {
+                "key": "meet",
+                "icon": "fa-brands fa-google",
+                "label": {
+                  "fr": "Google Meet"
+                }
+              },
+              {
+                "key": "phone",
+                "icon": "fa fa-phone",
+                "label": {
+                  "fr": "Téléphone"
+                }
+              }
+            ],
+            "children": [
+              {
+                "fragment": "tomoie-calendar-booking",
+                "type": "calendar",
+                "backGroundColor": null,
+                "backGroundImage": null,
+                "title": {
+                  "fr": "Choisissez une date et une heure"
+                },
+                "selectDayHint": {
+                  "fr": "Sélectionnez d'abord un jour dans le calendrier."
+                },
+                "disabledHint": {
+                  "fr": "Cochez la case ci-dessus pour choisir un créneau de visioconférence."
+                },
+                "selectedLabel": {
+                  "fr": "Rendez-vous sélectionné :"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "faq",
+    "title": {
+      "fr": "FAQ"
+    },
+    "url": "/faq",
+    "description": {
+      "fr": "Questions fréquentes sur Tomoie : simulateurs, vulnérabilité énergétique, aides, annuaire, espace professionnel et fournisseurs."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Questions fréquentes"
+        },
+        "breadcumbTitle": {
+          "fr": "FAQ"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-list-faq",
+            "type": "list",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "title": {
+              "fr": "Foire aux questions"
+            },
+            "description": {
+              "fr": "Les réponses aux questions les plus fréquentes. Utilisez la recherche ou filtrez par profil."
+            },
+            "searchPlaceholder": {
+              "fr": "Rechercher une question..."
+            },
+            "allLabel": {
+              "fr": "Toutes"
+            },
+            "categories": [
+              {
+                "key": "particuliers",
+                "label": {
+                  "fr": "Particuliers"
+                },
+                "color": "#1d7cf2"
+              },
+              {
+                "key": "simulateurs",
+                "label": {
+                  "fr": "Simulateurs"
+                },
+                "color": "#f97316"
+              },
+              {
+                "key": "professionnels",
+                "label": {
+                  "fr": "Professionnels"
+                },
+                "color": "#0d9488"
+              },
+              {
+                "key": "fournisseurs",
+                "label": {
+                  "fr": "Fournisseurs"
+                },
+                "color": "#eab308"
+              }
+            ],
+            "noResultsLabel": {
+              "fr": "Aucune question ne correspond à votre recherche."
+            }
+          }
+        ]
+      },
+      {
+        "fragment": "tomoie-cta-bar",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null
+      }
+    ]
+  },
+  {
+    "slug": "legal-notice",
+    "title": {
+      "fr": "Mentions légales"
+    },
+    "url": "/mentions-legales",
+    "description": {
+      "fr": "Mentions légales du site Tomoie : éditeur, hébergement, propriété intellectuelle."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Mentions légales"
+        },
+        "breadcumbTitle": {
+          "fr": "Mentions légales"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/legal-notice/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "privacy-policy",
+    "title": {
+      "fr": "Politique de confidentialité"
+    },
+    "url": "/politique-de-confidentialite",
+    "description": {
+      "fr": "Comment Tomoie protège vos données personnelles et celles de votre logement."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Politique de confidentialité"
+        },
+        "breadcumbTitle": {
+          "fr": "Politique de confidentialité"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/privacy-policy/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "general-terms",
+    "title": {
+      "fr": "Conditions générales d'utilisation"
+    },
+    "url": "/conditions-generales",
+    "description": {
+      "fr": "Conditions générales d'utilisation du site et des simulateurs Tomoie."
+    },
+    "isHomePage": false,
+    "structure": [
+      {
+        "fragment": "tomoie-page-start",
+        "type": "text-image",
+        "backGroundColor": null,
+        "backGroundImage": null,
+        "title": {
+          "fr": "Conditions générales d'utilisation"
+        },
+        "breadcumbTitle": {
+          "fr": "Conditions générales d'utilisation"
+        },
+        "children": [
+          {
+            "fragment": "tomoie-article-regular",
+            "type": "text-image",
+            "backGroundColor": null,
+            "backGroundImage": null,
+            "source": {
+              "type": "local",
+              "path": {
+                "fr": "/src/app/data/articles/general-terms/fr.html"
+              }
+            },
+            "loadingLabel": {
+              "fr": "Chargement du contenu..."
+            },
+            "errorLabel": {
+              "fr": "Impossible de charger ce contenu pour le moment."
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1202 @@
+{
+  "types": [
+    {
+      "key": "artisan",
+      "label": {
+        "fr": "Artisan"
+      },
+      "icon": "fa fa-wrench"
+    },
+    {
+      "key": "renovation-company",
+      "label": {
+        "fr": "Entreprise de rénovation"
+      },
+      "icon": "fa fa-building"
+    },
+    {
+      "key": "builder",
+      "label": {
+        "fr": "Constructeur"
+      },
+      "icon": "fa fa-home"
+    },
+    {
+      "key": "supplier",
+      "label": {
+        "fr": "Fournisseur de matériaux"
+      },
+      "icon": "fa fa-cubes"
+    },
+    {
+      "key": "design-office",
+      "label": {
+        "fr": "Bureau d'études / audit"
+      },
+      "icon": "fa fa-calculator"
+    }
+  ],
+  "trades": [
+    {
+      "key": "insulation",
+      "label": {
+        "fr": "Isolation"
+      }
+    },
+    {
+      "key": "windows",
+      "label": {
+        "fr": "Menuiseries"
+      }
+    },
+    {
+      "key": "heating",
+      "label": {
+        "fr": "Chauffage"
+      }
+    },
+    {
+      "key": "ventilation",
+      "label": {
+        "fr": "Ventilation"
+      }
+    },
+    {
+      "key": "hot-water",
+      "label": {
+        "fr": "Eau chaude"
+      }
+    },
+    {
+      "key": "solar",
+      "label": {
+        "fr": "Solaire"
+      }
+    },
+    {
+      "key": "roofing",
+      "label": {
+        "fr": "Toiture"
+      }
+    },
+    {
+      "key": "masonry",
+      "label": {
+        "fr": "Maçonnerie"
+      }
+    },
+    {
+      "key": "global-renovation",
+      "label": {
+        "fr": "Rénovation globale"
+      }
+    },
+    {
+      "key": "new-build",
+      "label": {
+        "fr": "Construction neuve"
+      }
+    },
+    {
+      "key": "energy-audit",
+      "label": {
+        "fr": "Audit énergétique"
+      }
+    },
+    {
+      "key": "thermal-study",
+      "label": {
+        "fr": "Étude thermique"
+      }
+    },
+    {
+      "key": "insulation-materials",
+      "label": {
+        "fr": "Matériaux isolants"
+      }
+    },
+    {
+      "key": "wood-materials",
+      "label": {
+        "fr": "Bois & biosourcés"
+      }
+    },
+    {
+      "key": "heating-equipment",
+      "label": {
+        "fr": "Équipements de chauffage"
+      }
+    }
+  ],
+  "professionals": [
+    {
+      "id": "pro-001",
+      "name": "Atelier Chêne Vert",
+      "type": "artisan",
+      "trades": [
+        "ventilation"
+      ],
+      "region": "auvergne-rhone-alpes",
+      "department": "69",
+      "city": "Lyon",
+      "rgeDeclared": true,
+      "rating": 4.1,
+      "reviews": 143,
+      "yearsActive": 9,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Artisan en ventilation intervenant sur Rhône et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-002",
+      "name": "Rénov' Pierre Bleue",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "auvergne-rhone-alpes",
+      "department": "38",
+      "city": "Grenoble",
+      "rgeDeclared": true,
+      "rating": 4.4,
+      "reviews": 67,
+      "yearsActive": 8,
+      "teamSize": "50+",
+      "daimyo": true,
+      "interventionRadiusKm": 30,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-003",
+      "name": "Maisons Tilleul",
+      "type": "builder",
+      "trades": [
+        "new-build",
+        "masonry"
+      ],
+      "region": "auvergne-rhone-alpes",
+      "department": "63",
+      "city": "Clermont-Ferrand",
+      "rgeDeclared": false,
+      "rating": 4.5,
+      "reviews": 21,
+      "yearsActive": 28,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-004",
+      "name": "Matériaux Volute",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "wood-materials"
+      ],
+      "region": "auvergne-rhone-alpes",
+      "department": "74",
+      "city": "Annecy",
+      "rgeDeclared": false,
+      "rating": 4.4,
+      "reviews": 144,
+      "yearsActive": 10,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-005",
+      "name": "Maison Alpin",
+      "type": "artisan",
+      "trades": [
+        "solar"
+      ],
+      "region": "bourgogne-franche-comte",
+      "department": "21",
+      "city": "Dijon",
+      "rgeDeclared": true,
+      "rating": 4.3,
+      "reviews": 146,
+      "yearsActive": 7,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Artisan en solaire intervenant sur Côte-d'Or et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-006",
+      "name": "Réno Sillon",
+      "type": "renovation-company",
+      "trades": [
+        "insulation",
+        "windows",
+        "ventilation"
+      ],
+      "region": "bourgogne-franche-comte",
+      "department": "25",
+      "city": "Besançon",
+      "rgeDeclared": true,
+      "rating": 4.3,
+      "reviews": 155,
+      "yearsActive": 32,
+      "teamSize": "21-50",
+      "daimyo": true,
+      "interventionRadiusKm": 50,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-007",
+      "name": "Constructions Clairière",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "bourgogne-franche-comte",
+      "department": "71",
+      "city": "Mâcon",
+      "rgeDeclared": false,
+      "rating": 4.5,
+      "reviews": 140,
+      "yearsActive": 34,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-008",
+      "name": "Matériaux Isard",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "windows"
+      ],
+      "region": "bourgogne-franche-comte",
+      "department": "21",
+      "city": "Dijon",
+      "rgeDeclared": false,
+      "rating": 4.5,
+      "reviews": 48,
+      "yearsActive": 24,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-009",
+      "name": "Atelier Mistral",
+      "type": "artisan",
+      "trades": [
+        "roofing",
+        "insulation"
+      ],
+      "region": "bretagne",
+      "department": "35",
+      "city": "Rennes",
+      "rgeDeclared": true,
+      "rating": 4.5,
+      "reviews": 86,
+      "yearsActive": 24,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Artisan couvreur intervenant sur Ille-et-Vilaine et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-010",
+      "name": "Habitat Grès Rose",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "bretagne",
+      "department": "29",
+      "city": "Quimper",
+      "rgeDeclared": false,
+      "rating": 4.9,
+      "reviews": 127,
+      "yearsActive": 7,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-011",
+      "name": "Maisons Ressac",
+      "type": "builder",
+      "trades": [
+        "new-build",
+        "masonry"
+      ],
+      "region": "bretagne",
+      "department": "56",
+      "city": "Vannes",
+      "rgeDeclared": false,
+      "rating": 4.7,
+      "reviews": 78,
+      "yearsActive": 27,
+      "teamSize": "21-50",
+      "daimyo": true,
+      "interventionRadiusKm": 120,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-012",
+      "name": "Matériaux Terre & Toit",
+      "type": "supplier",
+      "trades": [
+        "heating-equipment",
+        "solar"
+      ],
+      "region": "bretagne",
+      "department": "35",
+      "city": "Rennes",
+      "rgeDeclared": false,
+      "rating": 4.1,
+      "reviews": 21,
+      "yearsActive": 16,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-013",
+      "name": "Atelier Ombelle",
+      "type": "artisan",
+      "trades": [
+        "ventilation"
+      ],
+      "region": "centre-val-de-loire",
+      "department": "37",
+      "city": "Tours",
+      "rgeDeclared": true,
+      "rating": 4.8,
+      "reviews": 26,
+      "yearsActive": 13,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Artisan en ventilation intervenant sur Indre-et-Loire et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-014",
+      "name": "Habitat Volute",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "centre-val-de-loire",
+      "department": "45",
+      "city": "Orléans",
+      "rgeDeclared": false,
+      "rating": 4.8,
+      "reviews": 77,
+      "yearsActive": 29,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-015",
+      "name": "Constructions Tilleul",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "centre-val-de-loire",
+      "department": "18",
+      "city": "Bourges",
+      "rgeDeclared": false,
+      "rating": 4.2,
+      "reviews": 65,
+      "yearsActive": 17,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-016",
+      "name": "Négoce Boréal",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "windows"
+      ],
+      "region": "centre-val-de-loire",
+      "department": "37",
+      "city": "Tours",
+      "rgeDeclared": false,
+      "rating": 4.1,
+      "reviews": 142,
+      "yearsActive": 26,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-017",
+      "name": "Maison Clairière",
+      "type": "artisan",
+      "trades": [
+        "solar"
+      ],
+      "region": "corse",
+      "department": "2A",
+      "city": "Ajaccio",
+      "rgeDeclared": true,
+      "rating": 4.7,
+      "reviews": 122,
+      "yearsActive": 28,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Artisan en solaire intervenant sur Corse-du-Sud et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-018",
+      "name": "Rénov' Écorce",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "heating",
+        "ventilation"
+      ],
+      "region": "corse",
+      "department": "2B",
+      "city": "Bastia",
+      "rgeDeclared": true,
+      "rating": 4.1,
+      "reviews": 23,
+      "yearsActive": 16,
+      "teamSize": "50+",
+      "daimyo": true,
+      "interventionRadiusKm": 80,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-019",
+      "name": "Constructions Isard",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "corse",
+      "department": "2A",
+      "city": "Ajaccio",
+      "rgeDeclared": false,
+      "rating": 4.0,
+      "reviews": 44,
+      "yearsActive": 9,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-020",
+      "name": "Maison Lumière",
+      "type": "artisan",
+      "trades": [
+        "ventilation"
+      ],
+      "region": "grand-est",
+      "department": "67",
+      "city": "Strasbourg",
+      "rgeDeclared": true,
+      "rating": 4.2,
+      "reviews": 94,
+      "yearsActive": 26,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Artisan en ventilation intervenant sur Bas-Rhin et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-021",
+      "name": "Habitat Alpin",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "heating",
+        "ventilation"
+      ],
+      "region": "grand-est",
+      "department": "68",
+      "city": "Mulhouse",
+      "rgeDeclared": true,
+      "rating": 4.3,
+      "reviews": 42,
+      "yearsActive": 9,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-022",
+      "name": "Constructions Pierre Bleue",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "grand-est",
+      "department": "57",
+      "city": "Metz",
+      "rgeDeclared": false,
+      "rating": 4.9,
+      "reviews": 141,
+      "yearsActive": 26,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-023",
+      "name": "Négoce Pierre Bleue",
+      "type": "supplier",
+      "trades": [
+        "heating-equipment",
+        "solar"
+      ],
+      "region": "grand-est",
+      "department": "51",
+      "city": "Reims",
+      "rgeDeclared": false,
+      "rating": 4.8,
+      "reviews": 72,
+      "yearsActive": 26,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-024",
+      "name": "Maison Tilleul",
+      "type": "artisan",
+      "trades": [
+        "solar"
+      ],
+      "region": "hauts-de-france",
+      "department": "59",
+      "city": "Lille",
+      "rgeDeclared": true,
+      "rating": 4.3,
+      "reviews": 63,
+      "yearsActive": 15,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Artisan en solaire intervenant sur Nord et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-025",
+      "name": "Rénov' Ombelle",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "hauts-de-france",
+      "department": "80",
+      "city": "Amiens",
+      "rgeDeclared": true,
+      "rating": 4.3,
+      "reviews": 13,
+      "yearsActive": 4,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-026",
+      "name": "Maisons Clairière",
+      "type": "builder",
+      "trades": [
+        "new-build",
+        "global-renovation"
+      ],
+      "region": "hauts-de-france",
+      "department": "62",
+      "city": "Arras",
+      "rgeDeclared": false,
+      "rating": 4.4,
+      "reviews": 95,
+      "yearsActive": 26,
+      "teamSize": "1-5",
+      "daimyo": true,
+      "interventionRadiusKm": 50,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-027",
+      "name": "Matériaux Sillon",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "wood-materials"
+      ],
+      "region": "hauts-de-france",
+      "department": "59",
+      "city": "Lille",
+      "rgeDeclared": false,
+      "rating": 4.2,
+      "reviews": 165,
+      "yearsActive": 3,
+      "teamSize": "50+",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-028",
+      "name": "Atelier Ressac",
+      "type": "artisan",
+      "trades": [
+        "heating",
+        "ventilation"
+      ],
+      "region": "ile-de-france",
+      "department": "75",
+      "city": "Paris",
+      "rgeDeclared": true,
+      "rating": 4.8,
+      "reviews": 57,
+      "yearsActive": 33,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Artisan chauffagiste intervenant sur Paris et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-029",
+      "name": "Habitat Ressac",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "ile-de-france",
+      "department": "78",
+      "city": "Versailles",
+      "rgeDeclared": false,
+      "rating": 4.9,
+      "reviews": 107,
+      "yearsActive": 32,
+      "teamSize": "50+",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-030",
+      "name": "Constructions Ombelle",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "ile-de-france",
+      "department": "94",
+      "city": "Créteil",
+      "rgeDeclared": false,
+      "rating": 4.9,
+      "reviews": 13,
+      "yearsActive": 12,
+      "teamSize": "50+",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-031",
+      "name": "Comptoir Isard",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "wood-materials"
+      ],
+      "region": "ile-de-france",
+      "department": "77",
+      "city": "Meaux",
+      "rgeDeclared": false,
+      "rating": 4.6,
+      "reviews": 95,
+      "yearsActive": 12,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-032",
+      "name": "Maison Horizon",
+      "type": "artisan",
+      "trades": [
+        "roofing",
+        "insulation"
+      ],
+      "region": "normandie",
+      "department": "76",
+      "city": "Rouen",
+      "rgeDeclared": true,
+      "rating": 4.7,
+      "reviews": 41,
+      "yearsActive": 30,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Artisan couvreur intervenant sur Seine-Maritime et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-033",
+      "name": "Habitat Horizon",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "normandie",
+      "department": "14",
+      "city": "Caen",
+      "rgeDeclared": true,
+      "rating": 4.2,
+      "reviews": 156,
+      "yearsActive": 23,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-034",
+      "name": "Maisons Soleil Levant",
+      "type": "builder",
+      "trades": [
+        "new-build",
+        "global-renovation"
+      ],
+      "region": "normandie",
+      "department": "50",
+      "city": "Cherbourg-en-Cotentin",
+      "rgeDeclared": false,
+      "rating": 4.8,
+      "reviews": 175,
+      "yearsActive": 29,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-035",
+      "name": "Matériaux Brise",
+      "type": "supplier",
+      "trades": [
+        "heating-equipment",
+        "solar"
+      ],
+      "region": "normandie",
+      "department": "76",
+      "city": "Rouen",
+      "rgeDeclared": false,
+      "rating": 4.0,
+      "reviews": 44,
+      "yearsActive": 14,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-036",
+      "name": "Maison Isard",
+      "type": "artisan",
+      "trades": [
+        "insulation"
+      ],
+      "region": "nouvelle-aquitaine",
+      "department": "33",
+      "city": "Bordeaux",
+      "rgeDeclared": true,
+      "rating": 4.3,
+      "reviews": 138,
+      "yearsActive": 33,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Artisan en isolation intervenant sur Gironde et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-037",
+      "name": "Rénov' Tilleul",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "heating",
+        "ventilation"
+      ],
+      "region": "nouvelle-aquitaine",
+      "department": "87",
+      "city": "Limoges",
+      "rgeDeclared": true,
+      "rating": 4.1,
+      "reviews": 121,
+      "yearsActive": 4,
+      "teamSize": "1-5",
+      "daimyo": true,
+      "interventionRadiusKm": 50,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-038",
+      "name": "Bâtisseurs Clairière",
+      "type": "builder",
+      "trades": [
+        "new-build",
+        "global-renovation"
+      ],
+      "region": "nouvelle-aquitaine",
+      "department": "64",
+      "city": "Pau",
+      "rgeDeclared": false,
+      "rating": 4.5,
+      "reviews": 128,
+      "yearsActive": 35,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-039",
+      "name": "Matériaux Mistral",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "wood-materials"
+      ],
+      "region": "nouvelle-aquitaine",
+      "department": "17",
+      "city": "La Rochelle",
+      "rgeDeclared": false,
+      "rating": 4.4,
+      "reviews": 24,
+      "yearsActive": 18,
+      "teamSize": "50+",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-040",
+      "name": "Atelier Calcaire",
+      "type": "artisan",
+      "trades": [
+        "heating",
+        "ventilation"
+      ],
+      "region": "occitanie",
+      "department": "31",
+      "city": "Toulouse",
+      "rgeDeclared": true,
+      "rating": 4.6,
+      "reviews": 175,
+      "yearsActive": 26,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Artisan chauffagiste intervenant sur Haute-Garonne et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-041",
+      "name": "Habitat Granit",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "insulation",
+        "windows"
+      ],
+      "region": "occitanie",
+      "department": "34",
+      "city": "Montpellier",
+      "rgeDeclared": true,
+      "rating": 4.1,
+      "reviews": 130,
+      "yearsActive": 13,
+      "teamSize": "6-20",
+      "daimyo": true,
+      "interventionRadiusKm": 120,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-042",
+      "name": "Bâtisseurs Pierre Bleue",
+      "type": "builder",
+      "trades": [
+        "new-build",
+        "global-renovation"
+      ],
+      "region": "occitanie",
+      "department": "66",
+      "city": "Perpignan",
+      "rgeDeclared": false,
+      "rating": 4.4,
+      "reviews": 97,
+      "yearsActive": 23,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-043",
+      "name": "Comptoir Chêne Vert",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "wood-materials"
+      ],
+      "region": "occitanie",
+      "department": "12",
+      "city": "Rodez",
+      "rgeDeclared": false,
+      "rating": 4.4,
+      "reviews": 10,
+      "yearsActive": 27,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-044",
+      "name": "Atelier Pierre Bleue",
+      "type": "artisan",
+      "trades": [
+        "insulation"
+      ],
+      "region": "pays-de-la-loire",
+      "department": "44",
+      "city": "Nantes",
+      "rgeDeclared": false,
+      "rating": 4.7,
+      "reviews": 32,
+      "yearsActive": 8,
+      "teamSize": "6-20",
+      "daimyo": false,
+      "interventionRadiusKm": 80,
+      "description": "Artisan en isolation intervenant sur Loire-Atlantique et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-045",
+      "name": "Rénov' Soleil Levant",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "heating",
+        "ventilation"
+      ],
+      "region": "pays-de-la-loire",
+      "department": "49",
+      "city": "Angers",
+      "rgeDeclared": true,
+      "rating": 4.7,
+      "reviews": 179,
+      "yearsActive": 19,
+      "teamSize": "50+",
+      "daimyo": true,
+      "interventionRadiusKm": 120,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-046",
+      "name": "Bâtisseurs Cèdre",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "pays-de-la-loire",
+      "department": "85",
+      "city": "La Roche-sur-Yon",
+      "rgeDeclared": false,
+      "rating": 4.7,
+      "reviews": 52,
+      "yearsActive": 30,
+      "teamSize": "1-5",
+      "daimyo": true,
+      "interventionRadiusKm": 30,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-047",
+      "name": "Matériaux Ressac",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "wood-materials"
+      ],
+      "region": "pays-de-la-loire",
+      "department": "44",
+      "city": "Nantes",
+      "rgeDeclared": false,
+      "rating": 4.1,
+      "reviews": 62,
+      "yearsActive": 7,
+      "teamSize": "21-50",
+      "daimyo": false,
+      "interventionRadiusKm": 30,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-048",
+      "name": "Atelier Brise",
+      "type": "artisan",
+      "trades": [
+        "heating",
+        "hot-water"
+      ],
+      "region": "provence-alpes-cote-d-azur",
+      "department": "13",
+      "city": "Marseille",
+      "rgeDeclared": false,
+      "rating": 4.4,
+      "reviews": 74,
+      "yearsActive": 11,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Artisan chauffagiste intervenant sur Bouches-du-Rhône et départements limitrophes. Chantiers de maisons individuelles et petits collectifs.",
+      "demo": true
+    },
+    {
+      "id": "pro-049",
+      "name": "Rénov' Alpin",
+      "type": "renovation-company",
+      "trades": [
+        "global-renovation",
+        "heating",
+        "ventilation"
+      ],
+      "region": "provence-alpes-cote-d-azur",
+      "department": "06",
+      "city": "Nice",
+      "rgeDeclared": true,
+      "rating": 4.2,
+      "reviews": 85,
+      "yearsActive": 22,
+      "teamSize": "6-20",
+      "daimyo": true,
+      "interventionRadiusKm": 50,
+      "description": "Entreprise de rénovation énergétique multi-lots : de l'audit aux travaux, avec un interlocuteur unique pour coordonner le chantier.",
+      "demo": true
+    },
+    {
+      "id": "pro-050",
+      "name": "Bâtisseurs Boréal",
+      "type": "builder",
+      "trades": [
+        "new-build"
+      ],
+      "region": "provence-alpes-cote-d-azur",
+      "department": "84",
+      "city": "Avignon",
+      "rgeDeclared": false,
+      "rating": 4.9,
+      "reviews": 15,
+      "yearsActive": 3,
+      "teamSize": "1-5",
+      "daimyo": false,
+      "interventionRadiusKm": 50,
+      "description": "Constructeur de maisons individuelles performantes, de l'étude de terrain à la remise des clés.",
+      "demo": true
+    },
+    {
+      "id": "pro-051",
+      "name": "Négoce Tilleul",
+      "type": "supplier",
+      "trades": [
+        "insulation-materials",
+        "windows"
+      ],
+      "region": "provence-alpes-cote-d-azur",
+      "department": "83",
+      "city": "Toulon",
+      "rgeDeclared": false,
+      "rating": 4.6,
+      "reviews": 172,
+      "yearsActive": 30,
+      "teamSize": "50+",
+      "daimyo": false,
+      "interventionRadiusKm": 120,
+      "description": "Fournisseur de matériaux et équipements : stock régional, conseils techniques et livraison sur chantier.",
+      "demo": true
+    }
+  ]
+}

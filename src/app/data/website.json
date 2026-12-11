@@ -1,0 +1,42 @@
+{
+    "title": "Tomoie",
+    "domain": "tomoie.fr",
+    "logo": "/src/app/media/images/logo.png",
+    "logoMark": "/src/app/media/images/logo-mark.png",
+    "hoster": {
+        "name": "1&1 IONOS",
+        "address": {
+            "street": "Elgendorfer Str. 57",
+            "city": "Montabaur",
+            "postalCode": "56410",
+            "country": "Germany"
+        }
+    },
+    "company": {
+        "name": "Aienova — Tomoie",
+        "address": {
+            "street": "35 rue Franklin",
+            "city": "Mulhouse",
+            "postalCode": "68100",
+            "country": "France"
+        },
+        "registrationNumber": "FR123456789",
+        "TVANumber": "FR123456789",
+        "PublicationDirector": "Eudes KONDA",
+        "telephone": "+33 6 99 07 30 11"
+    },
+    "description": {
+        "fr": "Tomoie, la plateforme de la construction et de la rénovation énergétique : simulez la vulnérabilité énergétique de votre logement, estimez le coût des travaux et des matériaux, et trouvez les bons professionnels près de chez vous."
+    },
+    "defaultLanguage": "fr",
+    "languages": ["fr"],
+    "darkLightModeDefault": "auto",
+    "contact": {
+        "email": "contact@tomoie.fr",
+        "phone": "+33 6 99 07 30 11"
+    },
+    "socialMedia": {
+        "linkedin": "https://www.linkedin.com/company/aienova",
+        "youtube": "https://www.youtube.com/"
+    }
+}

@@ -1,0 +1,1131 @@
+{
+  "vulnerability": {
+    "referenceDegreeDays": 2500,
+    "altitudes": [
+      {
+        "key": "low",
+        "label": {
+          "fr": "Moins de 400 m"
+        },
+        "factor": 1.0
+      },
+      {
+        "key": "mid",
+        "label": {
+          "fr": "De 400 à 800 m"
+        },
+        "factor": 1.12
+      },
+      {
+        "key": "high",
+        "label": {
+          "fr": "Plus de 800 m"
+        },
+        "factor": 1.25
+      }
+    ],
+    "housingTypes": [
+      {
+        "key": "house",
+        "label": {
+          "fr": "Maison individuelle"
+        },
+        "factor": 1.0
+      },
+      {
+        "key": "apartment-ground",
+        "label": {
+          "fr": "Appartement — rez-de-chaussée"
+        },
+        "factor": 0.8
+      },
+      {
+        "key": "apartment-middle",
+        "label": {
+          "fr": "Appartement — étage intermédiaire"
+        },
+        "factor": 0.65
+      },
+      {
+        "key": "apartment-top",
+        "label": {
+          "fr": "Appartement — dernier étage"
+        },
+        "factor": 0.85
+      }
+    ],
+    "constructionPeriods": [
+      {
+        "key": "before-1948",
+        "label": {
+          "fr": "Avant 1948"
+        },
+        "heatingNeed": 230,
+        "envelopeScore": 70
+      },
+      {
+        "key": "1948-1974",
+        "label": {
+          "fr": "1948 – 1974"
+        },
+        "heatingNeed": 280,
+        "envelopeScore": 90
+      },
+      {
+        "key": "1975-1988",
+        "label": {
+          "fr": "1975 – 1988"
+        },
+        "heatingNeed": 210,
+        "envelopeScore": 70
+      },
+      {
+        "key": "1989-2000",
+        "label": {
+          "fr": "1989 – 2000"
+        },
+        "heatingNeed": 165,
+        "envelopeScore": 50
+      },
+      {
+        "key": "2001-2012",
+        "label": {
+          "fr": "2001 – 2012"
+        },
+        "heatingNeed": 120,
+        "envelopeScore": 30
+      },
+      {
+        "key": "after-2012",
+        "label": {
+          "fr": "Après 2012 (RT 2012 / RE 2020)"
+        },
+        "heatingNeed": 70,
+        "envelopeScore": 10
+      }
+    ],
+    "insulation": {
+      "roof": [
+        {
+          "key": "none",
+          "label": {
+            "fr": "Pas ou peu isolée"
+          },
+          "factor": 1.0,
+          "weakness": 3
+        },
+        {
+          "key": "partial",
+          "label": {
+            "fr": "Isolation ancienne / partielle"
+          },
+          "factor": 0.88,
+          "weakness": 2
+        },
+        {
+          "key": "good",
+          "label": {
+            "fr": "Bien isolée (< 15 ans)"
+          },
+          "factor": 0.75,
+          "weakness": 0
+        },
+        {
+          "key": "unknown",
+          "label": {
+            "fr": "Je ne sais pas"
+          },
+          "factor": 0.92,
+          "weakness": 2
+        }
+      ],
+      "walls": [
+        {
+          "key": "none",
+          "label": {
+            "fr": "Pas isolés"
+          },
+          "factor": 1.0,
+          "weakness": 3
+        },
+        {
+          "key": "partial",
+          "label": {
+            "fr": "Isolation ancienne / partielle"
+          },
+          "factor": 0.88,
+          "weakness": 2
+        },
+        {
+          "key": "good",
+          "label": {
+            "fr": "Bien isolés"
+          },
+          "factor": 0.75,
+          "weakness": 0
+        },
+        {
+          "key": "unknown",
+          "label": {
+            "fr": "Je ne sais pas"
+          },
+          "factor": 0.92,
+          "weakness": 2
+        }
+      ],
+      "floor": [
+        {
+          "key": "none",
+          "label": {
+            "fr": "Pas isolé"
+          },
+          "factor": 1.0,
+          "weakness": 2
+        },
+        {
+          "key": "good",
+          "label": {
+            "fr": "Isolé"
+          },
+          "factor": 0.92,
+          "weakness": 0
+        },
+        {
+          "key": "na",
+          "label": {
+            "fr": "Sans objet (étage, local chauffé dessous)"
+          },
+          "factor": 0.92,
+          "weakness": 0
+        }
+      ],
+      "windows": [
+        {
+          "key": "single",
+          "label": {
+            "fr": "Simple vitrage"
+          },
+          "factor": 1.1,
+          "weakness": 3
+        },
+        {
+          "key": "double-old",
+          "label": {
+            "fr": "Double vitrage ancien (avant 2000)"
+          },
+          "factor": 1.0,
+          "weakness": 2
+        },
+        {
+          "key": "double-recent",
+          "label": {
+            "fr": "Double vitrage récent"
+          },
+          "factor": 0.93,
+          "weakness": 0
+        },
+        {
+          "key": "triple",
+          "label": {
+            "fr": "Triple vitrage"
+          },
+          "factor": 0.88,
+          "weakness": 0
+        }
+      ]
+    },
+    "ventilation": [
+      {
+        "key": "none",
+        "label": {
+          "fr": "Aucune (aération par les fenêtres)"
+        },
+        "factor": 1.0,
+        "humidityRisk": 3
+      },
+      {
+        "key": "natural",
+        "label": {
+          "fr": "Grilles / ventilation naturelle"
+        },
+        "factor": 1.05,
+        "humidityRisk": 2
+      },
+      {
+        "key": "single-flow",
+        "label": {
+          "fr": "VMC simple flux"
+        },
+        "factor": 1.0,
+        "humidityRisk": 0
+      },
+      {
+        "key": "double-flow",
+        "label": {
+          "fr": "VMC double flux"
+        },
+        "factor": 0.85,
+        "humidityRisk": 0
+      }
+    ],
+    "heatingEnergies": [
+      {
+        "key": "fuel-oil",
+        "label": {
+          "fr": "Fioul"
+        },
+        "efficiency": 0.8,
+        "primaryFactor": 1.0,
+        "co2": 0.324,
+        "price": 0.12
+      },
+      {
+        "key": "gas",
+        "label": {
+          "fr": "Gaz naturel"
+        },
+        "efficiency": 0.9,
+        "primaryFactor": 1.0,
+        "co2": 0.227,
+        "price": 0.12
+      },
+      {
+        "key": "electric-convectors",
+        "label": {
+          "fr": "Électricité — convecteurs / radiateurs"
+        },
+        "efficiency": 1.0,
+        "primaryFactor": 2.3,
+        "co2": 0.079,
+        "price": 0.25
+      },
+      {
+        "key": "heat-pump",
+        "label": {
+          "fr": "Pompe à chaleur"
+        },
+        "efficiency": 2.8,
+        "primaryFactor": 2.3,
+        "co2": 0.079,
+        "price": 0.25
+      },
+      {
+        "key": "wood",
+        "label": {
+          "fr": "Bois / granulés"
+        },
+        "efficiency": 0.75,
+        "primaryFactor": 1.0,
+        "co2": 0.03,
+        "price": 0.08
+      },
+      {
+        "key": "district",
+        "label": {
+          "fr": "Réseau de chaleur"
+        },
+        "efficiency": 0.9,
+        "primaryFactor": 1.0,
+        "co2": 0.1,
+        "price": 0.11
+      }
+    ],
+    "heatingAges": [
+      {
+        "key": "recent",
+        "label": {
+          "fr": "Moins de 10 ans"
+        },
+        "factor": 1.0,
+        "weakness": 0
+      },
+      {
+        "key": "medium",
+        "label": {
+          "fr": "10 à 20 ans"
+        },
+        "factor": 1.06,
+        "weakness": 1
+      },
+      {
+        "key": "old",
+        "label": {
+          "fr": "Plus de 20 ans"
+        },
+        "factor": 1.15,
+        "weakness": 2
+      }
+    ],
+    "hotWaterNeed": 20,
+    "energyLabels": [
+      {
+        "label": "A",
+        "energy": 70,
+        "co2": 6
+      },
+      {
+        "label": "B",
+        "energy": 110,
+        "co2": 11
+      },
+      {
+        "label": "C",
+        "energy": 180,
+        "co2": 30
+      },
+      {
+        "label": "D",
+        "energy": 250,
+        "co2": 50
+      },
+      {
+        "label": "E",
+        "energy": 330,
+        "co2": 70
+      },
+      {
+        "label": "F",
+        "energy": 420,
+        "co2": 100
+      },
+      {
+        "label": "G",
+        "energy": 99999,
+        "co2": 99999
+      }
+    ]
+  },
+  "costs": {
+    "lots": [
+      {
+        "key": "attic",
+        "family": "envelope",
+        "icon": "fa fa-home",
+        "label": {
+          "fr": "Isolation des combles perdus"
+        },
+        "basis": "atticArea",
+        "basisUnit": {
+          "fr": "m²"
+        },
+        "gain": 0.25,
+        "vat": 5.5,
+        "description": {
+          "fr": "Le toit représente 25 à 30 % des déperditions d'une maison non isolée : c'est souvent le premier geste."
+        },
+        "materials": [
+          {
+            "key": "glass-wool",
+            "label": {
+              "fr": "Laine de verre soufflée (R ≈ 7)"
+            },
+            "priceMin": 20,
+            "priceMax": 30,
+            "materialShare": 0.35,
+            "product": {
+              "label": {
+                "fr": "Laine de verre à souffler — 32 cm"
+              },
+              "quantityPerBasis": 4.4,
+              "packSize": 16,
+              "packUnit": {
+                "fr": "sacs de 16 kg"
+              }
+            }
+          },
+          {
+            "key": "rock-wool",
+            "label": {
+              "fr": "Laine de roche soufflée (R ≈ 7)"
+            },
+            "priceMin": 22,
+            "priceMax": 32,
+            "materialShare": 0.38,
+            "product": {
+              "label": {
+                "fr": "Laine de roche à souffler — 30 cm"
+              },
+              "quantityPerBasis": 9,
+              "packSize": 20,
+              "packUnit": {
+                "fr": "sacs de 20 kg"
+              }
+            }
+          },
+          {
+            "key": "cellulose",
+            "label": {
+              "fr": "Ouate de cellulose (R ≈ 7) — biosourcé"
+            },
+            "priceMin": 25,
+            "priceMax": 35,
+            "materialShare": 0.4,
+            "product": {
+              "label": {
+                "fr": "Ouate de cellulose — 28 cm"
+              },
+              "quantityPerBasis": 9.8,
+              "packSize": 12.5,
+              "packUnit": {
+                "fr": "sacs de 12,5 kg"
+              }
+            },
+            "biosourced": true
+          },
+          {
+            "key": "wood-fiber",
+            "label": {
+              "fr": "Laine de bois en rouleaux (R ≈ 7) — biosourcé"
+            },
+            "priceMin": 38,
+            "priceMax": 55,
+            "materialShare": 0.5,
+            "product": {
+              "label": {
+                "fr": "Laine de bois 2 × 14 cm"
+              },
+              "quantityPerBasis": 2.1,
+              "packSize": 2.7,
+              "packUnit": {
+                "fr": "rouleaux de 2,7 m²"
+              }
+            },
+            "biosourced": true
+          }
+        ]
+      },
+      {
+        "key": "walls-ext",
+        "family": "envelope",
+        "icon": "fa fa-th-large",
+        "label": {
+          "fr": "Isolation des murs par l'extérieur (ITE)"
+        },
+        "basis": "wallArea",
+        "basisUnit": {
+          "fr": "m² de façade"
+        },
+        "gain": 0.22,
+        "vat": 5.5,
+        "description": {
+          "fr": "Supprime la plupart des ponts thermiques et préserve la surface habitable ; modifie l'aspect de la façade (urbanisme à vérifier)."
+        },
+        "materials": [
+          {
+            "key": "eps",
+            "label": {
+              "fr": "Polystyrène expansé graphité 14 cm + enduit"
+            },
+            "priceMin": 110,
+            "priceMax": 160,
+            "materialShare": 0.3,
+            "product": {
+              "label": {
+                "fr": "Panneaux PSE graphité 1,2 × 0,6 m"
+              },
+              "quantityPerBasis": 1.4583333333333335,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            }
+          },
+          {
+            "key": "rock-wool-ite",
+            "label": {
+              "fr": "Laine de roche 14 cm + enduit"
+            },
+            "priceMin": 140,
+            "priceMax": 200,
+            "materialShare": 0.33,
+            "product": {
+              "label": {
+                "fr": "Panneaux laine de roche 1,2 × 0,6 m"
+              },
+              "quantityPerBasis": 1.4583333333333335,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            }
+          },
+          {
+            "key": "wood-fiber-ite",
+            "label": {
+              "fr": "Fibre de bois 16 cm + enduit — biosourcé"
+            },
+            "priceMin": 160,
+            "priceMax": 230,
+            "materialShare": 0.36,
+            "product": {
+              "label": {
+                "fr": "Panneaux fibre de bois 1,25 × 0,6 m"
+              },
+              "quantityPerBasis": 1.4000000000000001,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            },
+            "biosourced": true
+          }
+        ]
+      },
+      {
+        "key": "walls-int",
+        "family": "envelope",
+        "icon": "fa fa-square-o",
+        "label": {
+          "fr": "Isolation des murs par l'intérieur (ITI)"
+        },
+        "basis": "wallArea",
+        "basisUnit": {
+          "fr": "m² de murs"
+        },
+        "gain": 0.18,
+        "vat": 5.5,
+        "description": {
+          "fr": "Moins coûteuse que l'ITE, elle réduit légèrement la surface habitable et se combine bien avec une rénovation intérieure."
+        },
+        "materials": [
+          {
+            "key": "glass-wool-plaster",
+            "label": {
+              "fr": "Laine de verre 12 cm + plaque de plâtre"
+            },
+            "priceMin": 45,
+            "priceMax": 80,
+            "materialShare": 0.4,
+            "product": {
+              "label": {
+                "fr": "Rouleaux laine de verre 12 cm"
+              },
+              "quantityPerBasis": 1.05,
+              "packSize": 4.5,
+              "packUnit": {
+                "fr": "rouleaux de 4,5 m²"
+              }
+            }
+          },
+          {
+            "key": "pu-board",
+            "label": {
+              "fr": "Complexe polyuréthane + plâtre (10+13 mm)"
+            },
+            "priceMin": 55,
+            "priceMax": 90,
+            "materialShare": 0.45,
+            "product": {
+              "label": {
+                "fr": "Complexes PU 1,2 × 2,6 m"
+              },
+              "quantityPerBasis": 0.33653846153846156,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            }
+          },
+          {
+            "key": "hemp",
+            "label": {
+              "fr": "Chanvre / fibre de bois 12 cm — biosourcé"
+            },
+            "priceMin": 70,
+            "priceMax": 110,
+            "materialShare": 0.45,
+            "product": {
+              "label": {
+                "fr": "Panneaux chanvre 1,2 × 0,6 m"
+              },
+              "quantityPerBasis": 1.4583333333333335,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            },
+            "biosourced": true
+          }
+        ]
+      },
+      {
+        "key": "floor",
+        "family": "envelope",
+        "icon": "fa fa-minus-square-o",
+        "label": {
+          "fr": "Isolation du plancher bas"
+        },
+        "basis": "floorArea",
+        "basisUnit": {
+          "fr": "m²"
+        },
+        "gain": 0.08,
+        "vat": 5.5,
+        "description": {
+          "fr": "Par le sous-sol ou le vide sanitaire : améliore nettement le confort (fin de la sensation de sol froid)."
+        },
+        "materials": [
+          {
+            "key": "eps-floor",
+            "label": {
+              "fr": "Panneaux polystyrène sous plafond de cave (10 cm)"
+            },
+            "priceMin": 30,
+            "priceMax": 50,
+            "materialShare": 0.4,
+            "product": {
+              "label": {
+                "fr": "Panneaux PSE 1,2 × 0,6 m"
+              },
+              "quantityPerBasis": 1.4583333333333335,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            }
+          },
+          {
+            "key": "rock-wool-floor",
+            "label": {
+              "fr": "Laine de roche projetée"
+            },
+            "priceMin": 35,
+            "priceMax": 55,
+            "materialShare": 0.35,
+            "product": {
+              "label": {
+                "fr": "Laine de roche à projeter"
+              },
+              "quantityPerBasis": 3,
+              "packSize": 20,
+              "packUnit": {
+                "fr": "sacs de 20 kg"
+              }
+            }
+          },
+          {
+            "key": "pu-floor",
+            "label": {
+              "fr": "Polyuréthane projeté"
+            },
+            "priceMin": 35,
+            "priceMax": 60,
+            "materialShare": 0.4,
+            "product": {
+              "label": {
+                "fr": "Mousse polyuréthane projetée"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "m² traités"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "key": "windows",
+        "family": "envelope",
+        "icon": "fa fa-columns",
+        "label": {
+          "fr": "Remplacement des fenêtres"
+        },
+        "basis": "windowCount",
+        "basisUnit": {
+          "fr": "fenêtres"
+        },
+        "gain": 0.1,
+        "vat": 5.5,
+        "description": {
+          "fr": "Les menuiseries pèsent 10 à 15 % des pertes ; à coordonner avec la ventilation pour éviter l'humidité."
+        },
+        "materials": [
+          {
+            "key": "pvc",
+            "label": {
+              "fr": "PVC double vitrage (Uw ≤ 1,3)"
+            },
+            "priceMin": 550,
+            "priceMax": 950,
+            "materialShare": 0.55,
+            "product": {
+              "label": {
+                "fr": "Fenêtres PVC double vitrage"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "fenêtres"
+              }
+            }
+          },
+          {
+            "key": "pvc-triple",
+            "label": {
+              "fr": "PVC triple vitrage"
+            },
+            "priceMin": 750,
+            "priceMax": 1200,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "Fenêtres PVC triple vitrage"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "fenêtres"
+              }
+            },
+            "gainBonus": 0.03
+          },
+          {
+            "key": "aluminium",
+            "label": {
+              "fr": "Aluminium à rupture de pont thermique"
+            },
+            "priceMin": 850,
+            "priceMax": 1400,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "Fenêtres aluminium RPT"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "fenêtres"
+              }
+            }
+          },
+          {
+            "key": "wood",
+            "label": {
+              "fr": "Bois double vitrage"
+            },
+            "priceMin": 850,
+            "priceMax": 1350,
+            "materialShare": 0.58,
+            "product": {
+              "label": {
+                "fr": "Fenêtres bois"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "fenêtres"
+              }
+            }
+          },
+          {
+            "key": "wood-alu",
+            "label": {
+              "fr": "Mixte bois-aluminium"
+            },
+            "priceMin": 1100,
+            "priceMax": 1700,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "Fenêtres bois-alu"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "fenêtres"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "key": "ventilation",
+        "family": "systems",
+        "icon": "fa fa-refresh",
+        "label": {
+          "fr": "Ventilation (VMC)"
+        },
+        "basis": "unit",
+        "basisUnit": {
+          "fr": "installation"
+        },
+        "gain": 0.05,
+        "vat": 10,
+        "description": {
+          "fr": "Indispensable dès qu'on rend le logement étanche : elle protège le bâti et la santé des occupants."
+        },
+        "materials": [
+          {
+            "key": "hygro-b",
+            "label": {
+              "fr": "VMC simple flux hygroréglable B"
+            },
+            "priceMin": 900,
+            "priceMax": 2200,
+            "materialShare": 0.5,
+            "product": {
+              "label": {
+                "fr": "Kit VMC hygro B (caisson, bouches, gaines)"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "kit"
+              }
+            }
+          },
+          {
+            "key": "double-flow",
+            "label": {
+              "fr": "VMC double flux haut rendement"
+            },
+            "priceMin": 4500,
+            "priceMax": 9000,
+            "materialShare": 0.55,
+            "product": {
+              "label": {
+                "fr": "Centrale double flux + réseau de gaines"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "kit"
+              }
+            },
+            "gainBonus": 0.07
+          }
+        ]
+      },
+      {
+        "key": "heating",
+        "family": "systems",
+        "icon": "fa fa-fire",
+        "label": {
+          "fr": "Chauffage"
+        },
+        "basis": "heatingSize",
+        "basisUnit": {
+          "fr": "installation"
+        },
+        "gain": 0.3,
+        "vat": 5.5,
+        "description": {
+          "fr": "À dimensionner après l'isolation : un logement mieux isolé a besoin d'un générateur plus petit, donc moins cher."
+        },
+        "materials": [
+          {
+            "key": "air-water-hp",
+            "label": {
+              "fr": "Pompe à chaleur air/eau"
+            },
+            "priceMin": 11000,
+            "priceMax": 17000,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "PAC air/eau"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "unité"
+              }
+            },
+            "gainBonus": 0.15
+          },
+          {
+            "key": "pellet-boiler",
+            "label": {
+              "fr": "Chaudière à granulés"
+            },
+            "priceMin": 14000,
+            "priceMax": 22000,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "Chaudière granulés + silo"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "unité"
+              }
+            }
+          },
+          {
+            "key": "pellet-stove",
+            "label": {
+              "fr": "Poêle à granulés"
+            },
+            "priceMin": 3500,
+            "priceMax": 7000,
+            "materialShare": 0.65,
+            "product": {
+              "label": {
+                "fr": "Poêle à granulés"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "unité"
+              }
+            },
+            "gainBonus": -0.12,
+            "fixedSize": true
+          },
+          {
+            "key": "air-air-hp",
+            "label": {
+              "fr": "Pompe à chaleur air/air (multisplit)"
+            },
+            "priceMin": 5000,
+            "priceMax": 12000,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "PAC air/air multisplit"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "unité"
+              }
+            },
+            "vat": 10
+          }
+        ]
+      },
+      {
+        "key": "hot-water",
+        "family": "systems",
+        "icon": "fa fa-tint",
+        "label": {
+          "fr": "Eau chaude sanitaire"
+        },
+        "basis": "unit",
+        "basisUnit": {
+          "fr": "installation"
+        },
+        "gain": 0.06,
+        "vat": 5.5,
+        "description": {
+          "fr": "Le chauffe-eau représente souvent 10 à 15 % de la facture d'énergie d'un logement."
+        },
+        "materials": [
+          {
+            "key": "thermodynamic",
+            "label": {
+              "fr": "Chauffe-eau thermodynamique 200 L"
+            },
+            "priceMin": 2500,
+            "priceMax": 4200,
+            "materialShare": 0.65,
+            "product": {
+              "label": {
+                "fr": "Chauffe-eau thermodynamique"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "unité"
+              }
+            }
+          },
+          {
+            "key": "solar-water",
+            "label": {
+              "fr": "Chauffe-eau solaire individuel (CESI)"
+            },
+            "priceMin": 4500,
+            "priceMax": 7500,
+            "materialShare": 0.6,
+            "product": {
+              "label": {
+                "fr": "Capteurs solaires + ballon"
+              },
+              "quantityPerBasis": 1,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "kit"
+              }
+            },
+            "gainBonus": 0.02
+          }
+        ]
+      },
+      {
+        "key": "solar-pv",
+        "family": "production",
+        "icon": "fa fa-sun-o",
+        "label": {
+          "fr": "Panneaux solaires photovoltaïques"
+        },
+        "basis": "kwc",
+        "basisUnit": {
+          "fr": "kWc"
+        },
+        "gain": 0.12,
+        "vat": 10,
+        "description": {
+          "fr": "Production d'électricité en autoconsommation ; rentabilité liée à l'ensoleillement local et à l'orientation du toit."
+        },
+        "materials": [
+          {
+            "key": "pv-mono",
+            "label": {
+              "fr": "Modules monocristallins 425 Wc"
+            },
+            "priceMin": 2300,
+            "priceMax": 3200,
+            "materialShare": 0.55,
+            "product": {
+              "label": {
+                "fr": "Panneaux 425 Wc"
+              },
+              "quantityPerBasis": 2.3529411764705883,
+              "packSize": 1,
+              "packUnit": {
+                "fr": "panneaux"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "heatingSizeReference": 100,
+    "defaultBillPerSquareMeter": 18,
+    "aids": [
+      {
+        "name": "MaPrimeRénov'",
+        "description": {
+          "fr": "Aide de l'État (Anah) pour les gestes de rénovation ou la rénovation d'ampleur, selon revenus et gain énergétique. Montants et conditions à vérifier à la date du projet."
+        }
+      },
+      {
+        "name": "Certificats d'économies d'énergie (CEE)",
+        "description": {
+          "fr": "Primes versées par les fournisseurs d'énergie ; cumulables sous conditions."
+        }
+      },
+      {
+        "name": "Éco-prêt à taux zéro",
+        "description": {
+          "fr": "Prêt sans intérêts pour financer des travaux d'amélioration énergétique, sous conditions."
+        }
+      },
+      {
+        "name": "TVA à taux réduit",
+        "description": {
+          "fr": "5,5 % sur la plupart des travaux d'amélioration énergétique réalisés par un professionnel dans un logement de plus de 2 ans."
+        }
+      },
+      {
+        "name": "Aides locales",
+        "description": {
+          "fr": "Régions, départements et intercommunalités proposent parfois des compléments : renseignez-vous auprès de France Rénov'."
+        }
+      }
+    ]
+  }
+}
